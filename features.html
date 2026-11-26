@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Features — Vidmora Official Android App</title>
+  <meta name="description" content="Explore all features of Vidmora: 4K &amp; MP3 downloads, Shorts player, gesture controls, Ambient Mode, background play, and AMOLED Emerald Green theme." />
+  <link rel="icon" type="image/png" href="assets/images/vidmora-logo.png" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="aurora-orb aurora-orb--1"></div>
+    <div class="aurora-orb aurora-orb--2"></div>
+  </div>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="Vidmora Home">
+        <span class="brand-icon-wrap"><img src="assets/images/vidmora-logo.png" alt="Vidmora App Icon" /></span>
+        <span class="brand-name">Vidmora <span class="brand-dot" aria-hidden="true"></span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+        <a href="features.html" class="nav-link is-active" data-i18n="nav.features">Features</a>
+        <a href="download.html" class="nav-link" data-i18n="nav.download">Download APK</a>
+        <a href="faq.html" class="nav-link" data-i18n="nav.faq">FAQ</a>
+        <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="bn" aria-pressed="false">বাংলা</button>
+        </div>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle Light or Dark Theme">
+          <svg data-icon="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg data-icon="moon" style="display:none" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <a href="download.html" class="btn btn--primary btn--sm btn-shimmer magnetic-btn nav-cta-desktop" data-apk-download data-i18n="nav.cta">Download APK</a>
+        <button type="button" class="hamburger-btn" data-mobile-toggle aria-expanded="false" aria-label="Open Navigation Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" data-mobile-drawer>
+    <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+    <a href="features.html" class="nav-link is-active" data-i18n="nav.features">Features</a>
+    <a href="download.html" class="nav-link" data-i18n="nav.download">Download APK</a>
+    <a href="faq.html" class="nav-link" data-i18n="nav.faq">FAQ</a>
+    <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+    <a href="privacy.html" class="nav-link" data-i18n="nav.privacy">Privacy</a>
+    <div class="mobile-drawer-controls">
+      <a href="download.html" class="btn btn--primary btn-shimmer" data-apk-download>
+        <span data-i18n="home.btnDownload">Download Vidmora APK</span> (<span data-config="size">64.3 MB</span>)
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container reveal">
+        <span class="eyebrow-badge" data-i18n="feat.heroEyebrow">Complete Capabilities</span>
+        <h1 class="hero-title" style="max-width:780px; margin-inline:auto;" data-i18n-html="feat.heroTitle">
+          Built for <span class="gradient-text">Speed, Quality &amp; Control</span>
+        </h1>
+        <p class="section-subtitle" style="max-width:650px; margin-inline:auto;" data-i18n="feat.heroDesc">
+          Every detail inside Vidmora is crafted to give you a flagship media experience — from instant stream loading to pro-grade offline downloads.
+        </p>
+      </div>
+    </section>
+
+    <!-- Streaming & Discovery -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="section-header section-header--left reveal">
+          <h2 class="section-title" data-i18n="feat.sec1Title">Streaming &amp; Discovery</h2>
+          <p class="section-subtitle" data-i18n="feat.sec1Sub">Browse trending feeds, search with advanced filters, and jump straight into full-screen Shorts without logging in.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="glass-card spotlight-card reveal">
+            <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg></div>
+            <h3 class="card-title" data-i18n="feat.c1.t">Instant Video Loading</h3>
+            <p class="card-desc" data-i18n="feat.c1.d">Videos start playing in under a second. You can also choose how much to pre-load — perfect for slow or fast connections.</p>
+          </article>
+          <article class="glass-card spotlight-card reveal" style="--delay:70ms;">
+            <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="7" y="2" width="10" height="20" rx="2"></rect><polygon points="10 9 15 12 10 15 10 9"></polygon></svg></div>
+            <h3 class="card-title" data-i18n="feat.c2.t">Dedicated Shorts Player</h3>
+            <p class="card-desc" data-i18n="feat.c2.d">Swipe seamlessly through vertical short-form videos with dedicated playback controls and one-tap offline saving.</p>
+          </article>
+          <article class="glass-card spotlight-card reveal" style="--delay:140ms;">
+            <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></div>
+            <h3 class="card-title" data-i18n="feat.c3.t">Link Share Receiver</h3>
+            <p class="card-desc" data-i18n="feat.c3.d">Share or paste any video URL from another app to open, stream, or download it inside Vidmora immediately.</p>
+          </article>
+          <article class="glass-card spotlight-card reveal" style="--delay:80ms;">
+            <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg></div>
+            <h3 class="card-title" data-i18n="feat.c4.t">Advanced Search Filters</h3>
+            <p class="card-desc" data-i18n="feat.c4.d">Filter results by Videos, Shorts, Channels, or Playlists — plus upload date, duration, and relevance sorting.</p>
+          </article>
+          <article class="glass-card spotlight-card reveal" style="--delay:150ms;">
+            <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg></div>
+            <h3 class="card-title" data-i18n="feat.c5.t">Smart Topic Personalization</h3>
+            <p class="card-desc" data-i18n="feat.c5.d">Customize your home feed across Music, Gaming, Tech, Education, Sports, and more — ranked 100% locally.</p>
+          </article>
+          <article class="glass-card spotlight-card reveal" style="--delay:220ms;">
+            <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div>
+            <h3 class="card-title" data-i18n="feat.c6.t">Safe Content Guard</h3>
+            <p class="card-desc" data-i18n="feat.c6.d">Optional mature content filter blurs sensitive thumbnails automatically for safer family browsing.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pro Player & Smart Downloads -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header section-header--left reveal">
+          <h2 class="section-title" data-i18n="feat.sec2Title">Pro Player &amp; Smart Downloads</h2>
+          <p class="section-subtitle" data-i18n="feat.sec2Sub">Watch comfortably anywhere and save files directly to your device Gallery and Music library.</p>
+        </div>
+
+        <div class="grid-2">
+          <article class="glass-card spotlight-card reveal">
+            <h3 class="card-title" data-i18n="feat.p1.t">Swipe &amp; Hold Gestures</h3>
+            <p class="card-desc" data-i18n="feat.p1.d">Swipe left or right to adjust brightness and volume. Double-tap to skip forward, press-and-hold for 2× speed playback.</p>
+          </article>
+          <article class="glass-card spotlight-card reveal" style="--delay:80ms;">
+            <h3 class="card-title" data-i18n="feat.p2.t">Ambient Mode &amp; Zoom</h3>
+            <p class="card-desc" data-i18n="feat.p2.d">Dynamic color glow that matches the video, with pinch-to-zoom fullscreen support and variable playback speed.</p>
+          </article>
+          <article class="glass-card spotlight-card reveal" style="--delay:140ms;">
+            <h3 class="card-title" data-i18n="feat.p3.t">Background Audio Play</h3>
+            <p class="card-desc" data-i18n="feat.p3.d">Keep listening with the screen off — choose Always On, Headphones Only, or Off mode.</p>
+          </article>
+          <article class="glass-card spotlight-card reveal" style="--delay:200ms;">
+            <h3 class="card-title" data-i18n="feat.p4.t">Wi-Fi Only &amp; Quick Presets</h3>
+            <p class="card-desc" data-i18n="feat.p4.d">Save mobile data with Wi-Fi-only mode, and instantly download in your preferred quality with one-tap presets.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appearance & 6 Accents -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="glass-card spotlight-card reveal">
+          <h2 class="card-title" style="font-size:1.65rem;" data-i18n="feat.themeTitle">AMOLED Pure Black + 6 Accent Palettes</h2>
+          <p class="card-desc" style="max-width:740px;" data-i18n="feat.themeDesc">
+            Vidmora ships with Emerald Green as its signature look, alongside Dark, Light, and true AMOLED Black modes plus 5 extra accent themes.
+          </p>
+          <div class="palette-swatches">
+            <span class="palette-pill is-primary"><span class="swatch-dot" style="background:#32d75b;"></span> Emerald Green (Default)</span>
+            <span class="palette-pill"><span class="swatch-dot" style="background:#8b7cff;"></span> Electric Violet</span>
+            <span class="palette-pill"><span class="swatch-dot" style="background:#ff6b81;"></span> Crimson Coral</span>
+            <span class="palette-pill"><span class="swatch-dot" style="background:#2ec4b6;"></span> Emerald Teal</span>
+            <span class="palette-pill"><span class="swatch-dot" style="background:#5b9eff;"></span> Ocean Cobalt</span>
+            <span class="palette-pill"><span class="swatch-dot" style="background:#f5a623;"></span> Amber Gold</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-banner reveal-scale">
+          <h2 data-i18n="cta.title">Ready for Ad-Free Streaming &amp; 4K Downloads?</h2>
+          <p data-i18n="cta.desc">Join thousands of Android users enjoying fast, private, and limitless media with Vidmora v1.0.0.</p>
+          <a href="download.html" class="btn btn--primary btn--lg btn-shimmer magnetic-btn" data-apk-download>
+            <span data-i18n="home.btnDownload">Download Vidmora APK</span> (<span data-config="size">64.3 MB</span>)
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-link" style="margin-bottom:0.85rem;">
+            <span class="brand-icon-wrap"><img src="assets/images/vidmora-logo.png" alt="Vidmora" /></span>
+            <span>Vidmora</span>
+          </a>
+          <p style="color:var(--text-secondary); font-size:0.9rem; max-width:320px;" data-i18n="footer.tagline">Guest-first, ultra-fast Android video streaming, Shorts discovery &amp; offline media downloader — built with privacy at the core.</p>
+        </div>
+        <div class="footer-col"><h4 data-i18n="footer.col1">Explore</h4><ul class="footer-links"><li><a href="index.html" data-i18n="nav.home">Home</a></li><li><a href="features.html" data-i18n="nav.features">Features</a></li><li><a href="download.html" data-i18n="nav.download">Download APK</a></li></ul></div>
+        <div class="footer-col"><h4 data-i18n="footer.col2">Support</h4><ul class="footer-links"><li><a href="faq.html" data-i18n="nav.faq">FAQ</a></li><li><a href="download.html#install-guide" data-i18n="install.eyebrow">3-Step Quick Setup</a></li><li><a href="about.html#contact" data-i18n="about.contactTitle">Get in Touch</a></li></ul></div>
+        <div class="footer-col"><h4 data-i18n="footer.col3">Legal &amp; Trust</h4><ul class="footer-links"><li><a href="about.html" data-i18n="nav.about">About</a></li><li><a href="privacy.html" data-i18n="nav.privacy">Privacy</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 Vidmora. All rights reserved.</span>
+        <span class="mono" style="font-size:0.8rem;"><span data-i18n="footer.pkgLabel">Official Release:</span> <strong data-config="minAndroid">Android 7.0+</strong> • <span data-config="version">v1.0.0</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/interactive.js"></script>
+</body>
+</html>

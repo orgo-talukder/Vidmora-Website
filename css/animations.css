@@ -1,0 +1,168 @@
+/* ==========================================================================
+   Vidmora Official Website — Trending Modern Animations & Transitions
+   ========================================================================== */
+
+/* Native Cross-Document Page Transitions */
+@view-transition {
+  navigation: auto;
+}
+
+::view-transition-old(root) {
+  animation: pageFadeOut 220ms ease both;
+}
+
+::view-transition-new(root) {
+  animation: pageFadeIn 300ms var(--ease-spring) both;
+}
+
+@keyframes pageFadeOut {
+  from { opacity: 1; transform: translateY(0); }
+  to   { opacity: 0; transform: translateY(-6px); }
+}
+
+@keyframes pageFadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Aurora Floating Orbs */
+@keyframes auroraDrift1 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50%      { transform: translate(45px, 35px) scale(1.08); }
+}
+
+@keyframes auroraDrift2 {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50%      { transform: translate(-40px, 50px) scale(1.1); }
+}
+
+.aurora-orb--1 {
+  animation: auroraDrift1 16s ease-in-out infinite;
+}
+
+.aurora-orb--2 {
+  animation: auroraDrift2 20s ease-in-out infinite;
+}
+
+/* Live Status Pulse */
+@keyframes pulseRing {
+  0%   { box-shadow: 0 0 0 0 rgba(50, 215, 91, 0.7); }
+  70%  { box-shadow: 0 0 0 9px rgba(50, 215, 91, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(50, 215, 91, 0); }
+}
+
+.live-dot {
+  animation: pulseRing 2.2s infinite;
+}
+
+/* Liquid Shimmer Effect on Primary CTA */
+.btn-shimmer::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -130%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(
+    110deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.36) 50%,
+    transparent 100%
+  );
+  transform: skewX(-20deg);
+  transition: left 620ms var(--ease-spring);
+  pointer-events: none;
+}
+
+.btn-shimmer:hover::after {
+  left: 140%;
+}
+
+/* Floating Glass Badges */
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) translateZ(26px); }
+  50%      { transform: translateY(-9px) translateZ(26px); }
+}
+
+@keyframes floatReverse {
+  0%, 100% { transform: translateY(0px) translateZ(34px); }
+  50%      { transform: translateY(8px) translateZ(34px); }
+}
+
+.floating-badge--tl {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
+
+.floating-badge--tr {
+  animation: floatReverse 5.2s ease-in-out infinite;
+}
+
+.floating-badge--bl {
+  animation: floatSlow 6s ease-in-out 0.8s infinite;
+}
+
+/* Download Sheet Progress Sweep inside Phone Mockup */
+@keyframes progressSweep {
+  0%   { width: 22%; }
+  65%  { width: 92%; }
+  100% { width: 100%; }
+}
+
+.sheet-progress-fill {
+  animation: progressSweep 3.8s var(--ease-smooth) infinite;
+}
+
+/* Infinite Marquee */
+@keyframes marqueeScroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.marquee-track {
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.marquee-band:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Scroll-Triggered Spring Reveals */
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity var(--duration-slow) var(--ease-spring),
+              transform var(--duration-slow) var(--ease-spring);
+  transition-delay: var(--delay, 0ms);
+}
+
+.reveal-scale {
+  opacity: 0;
+  transform: scale(0.95) translateY(18px);
+  transition: opacity var(--duration-slow) var(--ease-spring),
+              transform var(--duration-slow) var(--ease-spring);
+  transition-delay: var(--delay, 0ms);
+}
+
+.reveal.is-visible,
+.reveal-scale.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Accessibility: Respect Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .reveal,
+  .reveal-scale {
+    opacity: 1;
+    transform: none;
+  }
+}

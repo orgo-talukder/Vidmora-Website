@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download Vidmora APK v1.0.0 — Official Android Installer &amp; Guide</title>
+  <meta name="description" content="Download the official verified Vidmora APK for Android 7.0+. Includes Security Verification Code, QR code, and 3-step easy installation guide." />
+  <link rel="icon" type="image/png" href="assets/images/vidmora-logo.png" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="aurora-orb aurora-orb--1"></div>
+    <div class="aurora-orb aurora-orb--2"></div>
+  </div>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="Vidmora Home">
+        <span class="brand-icon-wrap"><img src="assets/images/vidmora-logo.png" alt="Vidmora App Icon" /></span>
+        <span class="brand-name">Vidmora <span class="brand-dot" aria-hidden="true"></span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+        <a href="features.html" class="nav-link" data-i18n="nav.features">Features</a>
+        <a href="download.html" class="nav-link is-active" data-i18n="nav.download">Download APK</a>
+        <a href="faq.html" class="nav-link" data-i18n="nav.faq">FAQ</a>
+        <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="bn" aria-pressed="false">বাংলা</button>
+        </div>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle Light or Dark Theme">
+          <svg data-icon="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg data-icon="moon" style="display:none" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <a href="https://github.com/orgo-talukder/Vidmora-app/releases/latest/download/Vidmora_v1.0.apk" class="btn btn--primary btn--sm btn-shimmer magnetic-btn nav-cta-desktop" data-apk-download data-i18n="nav.cta">Download APK</a>
+        <button type="button" class="hamburger-btn" data-mobile-toggle aria-expanded="false" aria-label="Open Navigation Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" data-mobile-drawer>
+    <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+    <a href="features.html" class="nav-link" data-i18n="nav.features">Features</a>
+    <a href="download.html" class="nav-link is-active" data-i18n="nav.download">Download APK</a>
+    <a href="faq.html" class="nav-link" data-i18n="nav.faq">FAQ</a>
+    <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+    <a href="privacy.html" class="nav-link" data-i18n="nav.privacy">Privacy</a>
+    <div class="mobile-drawer-controls">
+      <a href="https://github.com/orgo-talukder/Vidmora-app/releases/latest/download/Vidmora_v1.0.apk" class="btn btn--primary btn-shimmer" data-apk-download>
+        <span data-i18n="home.btnDownload">Download Vidmora APK</span> (<span data-config="size">64.3 MB</span>)
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container reveal">
+        <span class="eyebrow-badge" data-i18n="dl.heroEyebrow">Official Android Build</span>
+        <h1 class="hero-title" data-i18n-html="dl.heroTitle">Download <span class="gradient-text">Vidmora APK</span></h1>
+        <p class="section-subtitle" style="max-width:660px; margin-inline:auto;" data-i18n="dl.heroDesc">
+          Always download directly from the official Vidmora website to guarantee an unmodified, ad-free, and malware-free installation package.
+        </p>
+      </div>
+    </section>
+
+    <!-- Primary Download Card + QR -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="download-hero-card reveal">
+          <div>
+            <div style="display:flex; align-items:center; gap:1rem; margin-bottom:1.1rem;">
+              <img src="assets/images/app-icon.png" alt="Vidmora App Icon" style="width:64px; height:64px; border-radius:18px; border:1px solid var(--border-strong);" />
+              <div>
+                <h2 style="font-family:var(--font-display); font-size:1.55rem;" data-i18n="dl.cardTitle">Vidmora Official Android App</h2>
+                <p style="color:var(--text-secondary); font-size:0.92rem;" data-i18n="dl.cardSub">Official release • Tested on Android 7 through Android 16</p>
+              </div>
+            </div>
+
+            <div class="tag-row" style="margin-bottom:1.4rem;">
+              <span class="tag-pill" data-config="version">v1.0.0</span>
+              <span class="tag-pill" data-config="size">64.3 MB</span>
+              <span class="tag-pill" data-config="minAndroid">Android 7.0+</span>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:0.85rem; align-items:center;">
+              <a href="https://github.com/orgo-talukder/Vidmora-app/releases/latest/download/Vidmora_v1.0.apk" class="btn btn--primary btn--lg btn-shimmer magnetic-btn" data-apk-download>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                <span data-i18n="home.btnDownload">Download Vidmora APK</span>
+              </a>
+              <button type="button" class="btn btn--glass" data-copy-apk-url data-i18n="dl.copyLink">Copy Direct APK Link</button>
+            </div>
+
+            <div class="checksum-box">
+              <span class="mono" style="font-size:0.75rem; color:var(--accent); flex-shrink:0;" data-i18n="dl.secCodeLabel">Security Verification Code:</span>
+              <span class="checksum-text" data-config="sha256">FCDE5A3D049115DCD4AA46AE6ACF50AFBB8BAD4CE96E194F1B7643A0FBB8D1BB</span>
+              <button type="button" class="btn btn--glass btn--sm" data-copy-sha data-i18n="dl.copySha">Copy</button>
+            </div>
+          </div>
+
+          <div class="qr-panel">
+            <h3 style="font-family:var(--font-display); font-size:1.1rem;" data-i18n="dl.qrTitle">Download on Phone</h3>
+            <div class="qr-frame" data-qr-container data-qr-size="148" aria-label="Vidmora APK QR Code">
+              <noscript>https://github.com/orgo-talukder/Vidmora-app/releases/latest</noscript>
+            </div>
+            <p style="font-size:0.84rem; color:var(--text-secondary);" data-i18n="dl.qrDesc">Scan with your Android camera or copy the direct link below.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 3-Step Install Guide -->
+    <section id="install-guide" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="dl.stepperTitle">Interactive Installation Walkthrough</h2>
+          <p class="section-subtitle" data-i18n="dl.stepperSub">Click any step below to preview how easy it is to install Vidmora on your phone.</p>
+        </div>
+
+        <div class="stepper-interactive reveal" data-install-stepper>
+          <div class="stepper-list">
+            <button type="button" class="stepper-item is-active" data-step-btn="0">
+              <span class="stepper-num">01</span>
+              <div>
+                <strong style="display:block; margin-bottom:0.25rem;" data-i18n="install.s1.title">1. Download Official APK</strong>
+                <span style="font-size:0.9rem; color:var(--text-secondary);" data-i18n="install.s1.desc">Tap the green Download APK button to save Vidmora_v1.0.apk (64.3 MB) directly to your Android device.</span>
+              </div>
+            </button>
+            <button type="button" class="stepper-item" data-step-btn="1">
+              <span class="stepper-num">02</span>
+              <div>
+                <strong style="display:block; margin-bottom:0.25rem;" data-i18n="install.s2.title">2. Allow Apps from this Source</strong>
+                <span style="font-size:0.9rem; color:var(--text-secondary);" data-i18n="install.s2.desc">Open the downloaded file and tap "Allow from this source" once when your phone asks for permission.</span>
+              </div>
+            </button>
+            <button type="button" class="stepper-item" data-step-btn="2">
+              <span class="stepper-num">03</span>
+              <div>
+                <strong style="display:block; margin-bottom:0.25rem;" data-i18n="install.s3.title">3. Install &amp; Complete Quick Setup</strong>
+                <span style="font-size:0.9rem; color:var(--text-secondary);" data-i18n="install.s3.desc">Open Vidmora and complete the short first-time setup (10 seconds) to unlock 4K video and high-quality audio downloads.</span>
+              </div>
+            </button>
+          </div>
+
+          <div class="stepper-stage">
+            <span class="eyebrow-badge" data-stage-step>STEP 01</span>
+            <img data-stage-img src="assets/images/feature-downloader.png" alt="Step preview" style="height:145px; width:auto; border-radius:16px;" />
+            <h3 data-stage-title style="font-family:var(--font-display); font-size:1.3rem;">Download the Official Vidmora APK</h3>
+            <p data-stage-desc style="font-size:0.93rem; color:var(--text-secondary); max-width:420px;"></p>
+            <span class="tag-pill" data-stage-pill>Downloading Vidmora_v1.0.apk</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- System Requirements & Changelog -->
+    <section class="section section--tight">
+      <div class="container grid-2">
+        <div class="reveal">
+          <h2 style="font-family:var(--font-display); font-size:1.6rem; margin-bottom:1.1rem;" data-i18n="dl.reqTitle">App Details</h2>
+          <table class="spec-table">
+            <tr><th data-i18n="dl.thVer">Version</th><td class="mono" data-config="version">v1.0.0</td></tr>
+            <tr><th data-i18n="dl.thSize">Download Size</th><td class="mono" data-config="size">64.3 MB</td></tr>
+            <tr><th data-i18n="dl.thMin">Minimum Android Version</th><td class="mono" data-config="minAndroid">Android 7.0+</td></tr>
+            <tr><th data-i18n="dl.thTarget">Latest Supported Android</th><td class="mono">Android 16</td></tr>
+            <tr><th data-i18n="dl.thRoot">Special Permissions</th><td data-i18n="dl.noRoot">None — works on any standard phone</td></tr>
+          </table>
+          <details class="tech-details">
+            <summary data-i18n="dl.techToggle">Technical Details (Optional)</summary>
+            <div class="tech-details-body">
+              <span data-i18n="dl.thPkg">App ID</span>
+              <span class="mono" data-config="package">com.vidmora.app</span>
+            </div>
+          </details>
+        </div>
+
+        <div class="glass-card spotlight-card reveal" style="--delay:100ms;">
+          <span class="eyebrow-badge" style="margin-bottom:0.9rem;">Changelog</span>
+          <h2 style="font-family:var(--font-display); font-size:1.6rem; margin-bottom:1rem;" data-i18n="dl.clTitle">What's New — v1.0.0</h2>
+          <ul style="display:flex; flex-direction:column; gap:0.8rem; color:var(--text-secondary); font-size:0.95rem;">
+            <li style="display:flex; gap:0.6rem;"><span style="color:var(--accent);">✓</span><span data-i18n="dl.cl1">First public release with no-login streaming and a full-screen Shorts player.</span></li>
+            <li style="display:flex; gap:0.6rem;"><span style="color:var(--accent);">✓</span><span data-i18n="dl.cl2">Download videos in any quality from low-data to 4K, and save audio in high quality.</span></li>
+            <li style="display:flex; gap:0.6rem;"><span style="color:var(--accent);">✓</span><span data-i18n="dl.cl3">Gesture-based video player, ambient screen glow, background listening, and green AMOLED theme.</span></li>
+            <li style="display:flex; gap:0.6rem;"><span style="color:var(--accent);">✓</span><span data-i18n="dl.cl4">A short first-time setup keeps the app small and fast to download.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-link" style="margin-bottom:0.85rem;">
+            <span class="brand-icon-wrap"><img src="assets/images/vidmora-logo.png" alt="Vidmora" /></span>
+            <span>Vidmora</span>
+          </a>
+          <p style="color:var(--text-secondary); font-size:0.9rem; max-width:320px;" data-i18n="footer.tagline">Guest-first, ultra-fast Android video streaming, Shorts discovery &amp; offline media downloader — built with privacy at the core.</p>
+        </div>
+        <div class="footer-col"><h4 data-i18n="footer.col1">Explore</h4><ul class="footer-links"><li><a href="index.html" data-i18n="nav.home">Home</a></li><li><a href="features.html" data-i18n="nav.features">Features</a></li><li><a href="download.html" data-i18n="nav.download">Download APK</a></li></ul></div>
+        <div class="footer-col"><h4 data-i18n="footer.col2">Support</h4><ul class="footer-links"><li><a href="faq.html" data-i18n="nav.faq">FAQ</a></li><li><a href="download.html#install-guide" data-i18n="install.eyebrow">3-Step Quick Setup</a></li><li><a href="about.html#contact" data-i18n="about.contactTitle">Get in Touch</a></li></ul></div>
+        <div class="footer-col"><h4 data-i18n="footer.col3">Legal &amp; Trust</h4><ul class="footer-links"><li><a href="about.html" data-i18n="nav.about">About</a></li><li><a href="privacy.html" data-i18n="nav.privacy">Privacy</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 Vidmora. All rights reserved.</span>
+        <span class="mono" style="font-size:0.8rem;"><span data-i18n="footer.pkgLabel">Official Release:</span> <strong data-config="minAndroid">Android 7.0+</strong> • <span data-config="version">v1.0.0</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/qrcode.js"></script>
+  <script src="js/interactive.js"></script>
+</body>
+</html>

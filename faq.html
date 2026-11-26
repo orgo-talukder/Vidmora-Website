@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ &amp; Help Center — Vidmora Official Android App</title>
+  <meta name="description" content="Answers to common questions about Vidmora APK download, safety, Play Store policy, 4K/MP3 formats, background playback, and local privacy." />
+  <link rel="icon" type="image/png" href="assets/images/vidmora-logo.png" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="aurora-orb aurora-orb--1"></div>
+    <div class="aurora-orb aurora-orb--2"></div>
+  </div>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link" aria-label="Vidmora Home">
+        <span class="brand-icon-wrap"><img src="assets/images/vidmora-logo.png" alt="Vidmora App Icon" /></span>
+        <span class="brand-name">Vidmora <span class="brand-dot" aria-hidden="true"></span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+        <a href="features.html" class="nav-link" data-i18n="nav.features">Features</a>
+        <a href="download.html" class="nav-link" data-i18n="nav.download">Download APK</a>
+        <a href="faq.html" class="nav-link is-active" data-i18n="nav.faq">FAQ</a>
+        <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="bn" aria-pressed="false">বাংলা</button>
+        </div>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle Light or Dark Theme">
+          <svg data-icon="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+          <svg data-icon="moon" style="display:none" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <a href="download.html" class="btn btn--primary btn--sm btn-shimmer magnetic-btn nav-cta-desktop" data-apk-download data-i18n="nav.cta">Download APK</a>
+        <button type="button" class="hamburger-btn" data-mobile-toggle aria-expanded="false" aria-label="Open Navigation Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" data-mobile-drawer>
+    <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
+    <a href="features.html" class="nav-link" data-i18n="nav.features">Features</a>
+    <a href="download.html" class="nav-link" data-i18n="nav.download">Download APK</a>
+    <a href="faq.html" class="nav-link is-active" data-i18n="nav.faq">FAQ</a>
+    <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+    <a href="privacy.html" class="nav-link" data-i18n="nav.privacy">Privacy</a>
+    <div class="mobile-drawer-controls">
+      <a href="download.html" class="btn btn--primary btn-shimmer" data-apk-download>
+        <span data-i18n="home.btnDownload">Download Vidmora APK</span> (<span data-config="size">64.3 MB</span>)
+      </a>
+    </div>
+  </div>
+
+  <main>
+    <section class="page-hero">
+      <div class="container reveal">
+        <span class="eyebrow-badge" data-i18n="faq.heroEyebrow">Help Center</span>
+        <h1 class="hero-title" data-i18n-html="faq.heroTitle">Frequently Asked <span class="gradient-text">Questions</span></h1>
+        <p class="section-subtitle" style="max-width:640px; margin-inline:auto;" data-i18n="faq.heroDesc">
+          Everything you need to know about downloading, installing, and getting the best speed out of Vidmora.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="faq-toolbar reveal">
+          <div class="faq-search-box">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input type="search" class="faq-search-input" data-faq-search data-i18n-placeholder="faq.searchPlaceholder" placeholder="Search questions (e.g. Play Store, MP3, safe, 4K)..." />
+          </div>
+          <div class="faq-filters">
+            <button type="button" class="faq-filter-btn is-active" data-faq-filter="all" data-i18n="faq.fAll">All Topics</button>
+            <button type="button" class="faq-filter-btn" data-faq-filter="install" data-i18n="faq.fInstall">Download &amp; Install</button>
+            <button type="button" class="faq-filter-btn" data-faq-filter="features" data-i18n="faq.fFeatures">Features &amp; Quality</button>
+            <button type="button" class="faq-filter-btn" data-faq-filter="privacy" data-i18n="faq.fPrivacy">Safety &amp; Privacy</button>
+          </div>
+        </div>
+
+        <div class="faq-list reveal" data-faq-list>
+          <div class="faq-item is-open" data-faq-cat="privacy">
+            <button type="button" class="faq-question" aria-expanded="true"><span data-i18n="faq.q1">Is Vidmora completely free to use?</span><span class="faq-chevron">⌄</span></button>
+            <div class="faq-answer-wrap"><div class="faq-answer-inner"><p data-i18n="faq.a1">Yes! Vidmora is 100% free with no subscriptions, no paywalled resolutions, and zero ads.</p></div></div>
+          </div>
+
+          <div class="faq-item" data-faq-cat="install">
+            <button type="button" class="faq-question" aria-expanded="false"><span data-i18n="faq.q2">Why is Vidmora not listed on the Google Play Store?</span><span class="faq-chevron">⌄</span></button>
+            <div class="faq-answer-wrap"><div class="faq-answer-inner"><p data-i18n="faq.a2">Just like Snaptube, Google Play policies do not permit apps that allow saving videos directly from third-party streaming platforms. That is why we distribute the verified official APK directly here.</p></div></div>
+          </div>
+
+          <div class="faq-item" data-faq-cat="privacy">
+            <button type="button" class="faq-question" aria-expanded="false"><span data-i18n="faq.q3">Is the Vidmora APK safe to install on my phone?</span><span class="faq-chevron">⌄</span></button>
+            <div class="faq-answer-wrap"><div class="faq-answer-inner"><p data-i18n="faq.a3">Absolutely. Vidmora requires no special device access, collects zero personal data, and every official download includes a Security Verification Code so you know the file is genuine.</p></div></div>
+          </div>
+
+          <div class="faq-item" data-faq-cat="install">
+            <button type="button" class="faq-question" aria-expanded="false"><span data-i18n="faq.q4">Why does Vidmora ask to do a short setup on first launch?</span><span class="faq-chevron">⌄</span></button>
+            <div class="faq-answer-wrap"><div class="faq-answer-inner"><p data-i18n="faq.a4">To keep the app small and quick to download, the first time you open Vidmora it completes a short one-time setup (10–60 seconds) that enables high-quality video and audio downloads. This happens only once and is stored privately on your device.</p></div></div>
+          </div>
+
+          <div class="faq-item" data-faq-cat="features">
+            <button type="button" class="faq-question" aria-expanded="false"><span data-i18n="faq.q5">What video and audio quality options are available?</span><span class="faq-chevron">⌄</span></button>
+            <div class="faq-answer-wrap"><div class="faq-answer-inner"><p data-i18n="faq.a5">You can download videos in 360p, 480p, 720p, 1080p Full HD, 1440p (2K), and 2160p (4K). For audio, save in high-quality MP3 (up to 320kbps) or other popular audio formats.</p></div></div>
+          </div>
+
+          <div class="faq-item" data-faq-cat="privacy">
+            <button type="button" class="faq-question" aria-expanded="false"><span data-i18n="faq.q6">Do I need to sign in with a Google account?</span><span class="faq-chevron">⌄</span></button>
+            <div class="faq-answer-wrap"><div class="faq-answer-inner"><p data-i18n="faq.a6">Never. Vidmora is guest-first — you can search, follow channels, build playlists, and save Watch Later queues locally without creating or connecting any account.</p></div></div>
+          </div>
+
+          <div class="faq-item" data-faq-cat="features">
+            <button type="button" class="faq-question" aria-expanded="false"><span data-i18n="faq.q7">Where are my downloaded videos and songs saved?</span><span class="faq-chevron">⌄</span></button>
+            <div class="faq-answer-wrap"><div class="faq-answer-inner"><p data-i18n="faq.a7">Finished downloads appear automatically in your phone’s Gallery / Movies and Music folders, so any player app on your device can open them right away.</p></div></div>
+          </div>
+
+          <div class="faq-item" data-faq-cat="features">
+            <button type="button" class="faq-question" aria-expanded="false"><span data-i18n="faq.q8">Can I play videos in the background or with the screen off?</span><span class="faq-chevron">⌄</span></button>
+            <div class="faq-answer-wrap"><div class="faq-answer-inner"><p data-i18n="faq.a8">Yes. Enable Background Play in Settings → Player &amp; Gestures and pick Always On or Headphones Only.</p></div></div>
+          </div>
+        </div>
+
+        <p data-faq-empty style="display:none; text-align:center; color:var(--text-secondary); margin-top:2rem;" data-i18n="faq.empty">No matching questions found. Try a different keyword.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-link" style="margin-bottom:0.85rem;">
+            <span class="brand-icon-wrap"><img src="assets/images/vidmora-logo.png" alt="Vidmora" /></span>
+            <span>Vidmora</span>
+          </a>
+          <p style="color:var(--text-secondary); font-size:0.9rem; max-width:320px;" data-i18n="footer.tagline">Guest-first, ultra-fast Android video streaming, Shorts discovery &amp; offline media downloader — built with privacy at the core.</p>
+        </div>
+        <div class="footer-col"><h4 data-i18n="footer.col1">Explore</h4><ul class="footer-links"><li><a href="index.html" data-i18n="nav.home">Home</a></li><li><a href="features.html" data-i18n="nav.features">Features</a></li><li><a href="download.html" data-i18n="nav.download">Download APK</a></li></ul></div>
+        <div class="footer-col"><h4 data-i18n="footer.col2">Support</h4><ul class="footer-links"><li><a href="faq.html" data-i18n="nav.faq">FAQ</a></li><li><a href="download.html#install-guide" data-i18n="install.eyebrow">3-Step Quick Setup</a></li><li><a href="about.html#contact" data-i18n="about.contactTitle">Get in Touch</a></li></ul></div>
+        <div class="footer-col"><h4 data-i18n="footer.col3">Legal &amp; Trust</h4><ul class="footer-links"><li><a href="about.html" data-i18n="nav.about">About</a></li><li><a href="privacy.html" data-i18n="nav.privacy">Privacy</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 Vidmora. All rights reserved.</span>
+        <span class="mono" style="font-size:0.8rem;"><span data-i18n="footer.pkgLabel">Official Release:</span> <strong data-config="minAndroid">Android 7.0+</strong> • <span data-config="version">v1.0.0</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/interactive.js"></script>
+</body>
+</html>
