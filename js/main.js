@@ -173,7 +173,7 @@
 
   /* ---------- Scroll Reveal & Animated Counters ---------- */
   function initScrollReveal() {
-    const items = document.querySelectorAll('.reveal, .reveal-scale');
+    const items = document.querySelectorAll('.reveal, .reveal-scale, .reveal-left, .reveal-right');
     if (!items.length) return;
 
     if (prefersReducedMotion || !('IntersectionObserver' in window)) {

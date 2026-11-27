@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" href="css/tokens.css" as="style" />
   <link rel="preload" href="assets/images/vidmora-logo.png" as="image" />
+  <link rel="preload" href="assets/screenshots/video-player.jpg" as="image" />
   <link rel="stylesheet" href="css/tokens.css" />
   <link rel="stylesheet" href="css/layout.css" />
   <link rel="stylesheet" href="css/components.css" />
@@ -68,7 +69,8 @@
     <a href="download.html" class="nav-link" data-i18n="nav.download">Download APK</a>
     <a href="faq.html" class="nav-link" data-i18n="nav.faq">FAQ</a>
     <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
-    <a href="privacy.html" class="nav-link" data-i18n="nav.privacy">Privacy</a>
+    <a href="privacy.html" class="nav-link" data-i18n="nav.privacy">Privacy Policy</a>
+    <a href="terms.html" class="nav-link">Terms of Service</a>
     <div class="mobile-drawer-controls">
       <a href="download.html" class="btn btn--primary btn-shimmer" data-apk-download>
         <span data-i18n="home.btnDownload">Download Vidmora APK</span> (<span data-config="size">64.4 MB</span>)
@@ -77,7 +79,7 @@
   </div>
 
   <main>
-    <!-- Hero Section -->
+    <!-- 1. Hero Section (Dual Real-Screenshot 3D Phone Showcase) -->
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-content reveal">
@@ -91,14 +93,29 @@
           </h1>
 
           <p class="hero-description" data-i18n="home.heroDesc">
-            Discover trending videos &amp; Shorts, stream in silky-smooth HD, and download up to 4K video or crisp 320kbps MP3 audio — with zero login, zero ads, and 100% local privacy.
+            Discover trending videos &amp; Shorts, stream in silky-smooth HD, and download up to 4K video or crystal-clear audio — with zero login, zero ads, and complete privacy.
           </p>
+
+          <div class="hero-type-pills" aria-label="Supported Media Types">
+            <span class="hero-type-pill">
+              <span class="hero-type-pill-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></span>
+              <span data-i18n="hero.pillVideo">4K Video</span>
+            </span>
+            <span class="hero-type-pill">
+              <span class="hero-type-pill-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg></span>
+              <span data-i18n="hero.pillMusic">320k Music</span>
+            </span>
+            <span class="hero-type-pill">
+              <span class="hero-type-pill-icon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="7" y="2" width="10" height="20" rx="2"></rect></svg></span>
+              <span data-i18n="hero.pillShorts">Shorts</span>
+            </span>
+          </div>
 
           <div class="hero-actions">
             <a href="download.html" class="btn btn--primary btn--lg btn-shimmer magnetic-btn" data-apk-download>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               <span data-i18n="home.btnDownload">Download Vidmora APK</span>
-              <span class="mono" style="opacity:.85; font-size:0.84rem;" data-config="size">64.4 MB</span>
+              <span class="mono" style="opacity:.88; font-size:0.84rem;" data-config="size">64.4 MB</span>
             </a>
 
             <button type="button" class="btn btn--glass btn--lg" data-open-qr>
@@ -118,80 +135,45 @@
             </span>
             <span class="hero-meta-item">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>
-              <span data-i18n="home.metaSafe">Verified Clean APK</span>
+              <span data-i18n="home.metaSafe">Verified Safe APK</span>
             </span>
           </div>
         </div>
 
-        <!-- 3D Interactive Phone Showcase -->
-        <div class="hero-visual reveal-scale" style="--delay: 140ms;">
-          <div class="phone-stage" data-tilt-stage>
-            <div class="phone-glow-ring" aria-hidden="true"></div>
+        <!-- Dual Overlapping Real App Screenshot Mockups -->
+        <div class="hero-visual reveal-scale" style="--delay: 120ms;">
+          <div class="dual-phone-stage" data-tilt-stage>
+            <div class="dual-phone-glow" aria-hidden="true"></div>
 
-            <div class="floating-badge floating-badge--tl">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
-              <span>4K 60fps HDR</span>
+            <div class="device-mockup hero-phone-primary" role="button" tabindex="0" data-lightbox-index="1" aria-label="Preview Online Video Player Screenshot">
+              <div class="device-camera" aria-hidden="true"></div>
+              <div class="device-screen">
+                <img src="assets/screenshots/video-player.jpg" alt="Vidmora Android HD Video Player Screen" />
+                <div class="screen-glare" aria-hidden="true"></div>
+                <span class="screenshot-zoom-hint" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                </span>
+              </div>
             </div>
 
-            <div class="floating-badge floating-badge--tr">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg>
-              <span>MP3 320kbps</span>
+            <div class="device-mockup hero-phone-secondary" role="button" tabindex="0" data-lightbox-index="5" aria-label="Preview Offline Music Player Screenshot">
+              <div class="device-camera" aria-hidden="true"></div>
+              <div class="device-screen">
+                <img src="assets/screenshots/music-player.jpg" alt="Vidmora Offline Music Player Screen" />
+                <div class="screen-glare" aria-hidden="true"></div>
+                <span class="screenshot-zoom-hint" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                </span>
+              </div>
             </div>
 
-            <div class="floating-badge floating-badge--bl">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
-              <span>0 Ads • 0 Login</span>
-            </div>
-
-            <div class="phone-frame">
-              <div class="phone-screen">
-                <div class="phone-notch"></div>
-                <div class="app-topbar">
-                  <div class="app-brand">
-                    <img src="assets/images/vidmora-logo.png" alt="" />
-                    <span>Vidmora</span>
-                  </div>
-                  <span class="mono" style="font-size:0.65rem; color:#32d75b;" data-config="version">v1.1</span>
-                </div>
-
-                <div class="app-chip-row">
-                  <span class="app-chip is-active" data-i18n="phone.chipAll">For You</span>
-                  <span class="app-chip" data-i18n="phone.chipMusic">Music</span>
-                  <span class="app-chip" data-i18n="phone.chipGaming">Gaming</span>
-                  <span class="app-chip" data-i18n="phone.chipShorts">Shorts</span>
-                </div>
-
-                <div class="app-video-card">
-                  <div class="app-thumb">
-                    <span class="app-quality-tag">4K HDR</span>
-                    <div class="app-play-btn">
-                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"></polygon></svg>
-                    </div>
-                    <span class="app-duration-tag">12:48</span>
-                  </div>
-                  <div class="app-video-meta">
-                    <div>
-                      <div class="app-video-title" data-i18n="phone.vidTitle">Cyberpunk Emerald Night — 4K HDR Visuals</div>
-                      <div class="app-video-sub" data-i18n="phone.vidSub">Vidmora Showcase • 1.8M views</div>
-                    </div>
-                    <span class="app-dl-pill" data-i18n="phone.dlBtn">Save 4K</span>
-                  </div>
-                </div>
-
-                <div class="app-download-sheet">
-                  <div class="sheet-head">
-                    <span data-i18n="phone.sheetTitle">Fast Download</span>
-                    <span class="sheet-badge" data-i18n="phone.sheetStatus">24.6 MB/s • Ready</span>
-                  </div>
-                  <div class="sheet-progress-track">
-                    <div class="sheet-progress-fill"></div>
-                  </div>
-                  <div class="sheet-formats">
-                    <span class="sheet-format-pill is-picked">4K Ultra HD</span>
-                    <span class="sheet-format-pill">1080p HD</span>
-                    <span class="sheet-format-pill">320k Audio</span>
-                  </div>
-                </div>
+            <div class="hero-trust-card">
+              <div class="hero-trust-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+              </div>
+              <div>
+                <div class="hero-trust-title" data-i18n="hero.trustTitle">100% Clean &amp; Guest-First App</div>
+                <div class="hero-trust-sub" data-i18n="hero.trustSub">Click any phone screenshot to view in full resolution</div>
               </div>
             </div>
           </div>
@@ -199,7 +181,7 @@
       </div>
     </section>
 
-    <!-- Infinite Feature Marquee -->
+    <!-- 2. Infinite Feature Marquee -->
     <div class="marquee-band" aria-hidden="true">
       <div class="marquee-track">
         <span class="marquee-item"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg><span data-i18n="mq.1">Up to 4K 60fps Video</span></span>
@@ -222,7 +204,157 @@
       </div>
     </div>
 
-    <!-- Stats Row -->
+    <!-- 3. App Intro + Duo Flagship Real Screenshot Showcase (VidMate-Inspired) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow-badge" data-i18n="duo.eyebrow">Real Android Interface</span>
+          <h2 class="section-title" data-i18n="duo.title">Built for Effortless Streaming &amp; Instant Saving</h2>
+          <p class="section-subtitle" data-i18n="duo.sub">
+            Vidmora combines a cinema-grade video &amp; music player with a one-tap download sheet — clean, responsive, and completely ad-free.
+          </p>
+        </div>
+
+        <div class="duo-showcase-grid">
+          <!-- Left Flagship Card: Video & Music Player -->
+          <article class="duo-showcase-card reveal-left">
+            <h3 class="duo-showcase-title" data-i18n="duo.c1.title">HD Video &amp; Music Player</h3>
+            <p class="duo-showcase-desc" data-i18n="duo.c1.desc">
+              Stream videos with Up Next queues &amp; Watch Later, or switch to the built-in Offline Music Player with Equalizer &amp; Sleep Timer.
+            </p>
+            <div class="duo-mode-switch" role="group" aria-label="Switch Player Screenshot">
+              <button type="button" class="duo-mode-btn is-active" data-duo-mode="video" data-i18n="duo.c1.tabVideo">Video Player</button>
+              <button type="button" class="duo-mode-btn" data-duo-mode="music" data-i18n="duo.c1.tabMusic">Music Player</button>
+            </div>
+            <div class="device-mockup duo-phone-wrap" role="button" tabindex="0" data-duo-lightbox data-lightbox-index="1" aria-label="Zoom Player Screenshot">
+              <div class="device-camera" aria-hidden="true"></div>
+              <div class="device-screen">
+                <img data-duo-img src="assets/screenshots/video-player.jpg" alt="Vidmora HD Video and Music Player Screenshot" loading="lazy" decoding="async" />
+                <div class="screen-glare" aria-hidden="true"></div>
+                <span class="screenshot-zoom-hint" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                </span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Right Flagship Card: All Sizes & Formats -->
+          <article class="duo-showcase-card reveal-right" style="--delay: 90ms;">
+            <h3 class="duo-showcase-title" data-i18n="duo.c2.title">All Sizes &amp; Formats</h3>
+            <p class="duo-showcase-desc" data-i18n="duo.c2.desc">
+              Pick exact quality before downloading — Fast Audio (M4A/MP3), 360p data-saver, 1080p Full HD, or up to 4K Ultra HD in one tap.
+            </p>
+            <div class="tag-row" style="justify-content:center; margin-top:0; margin-bottom:1.35rem;">
+              <span class="tag-pill">M4A / MP3</span>
+              <span class="tag-pill">360p – 1080p</span>
+              <span class="tag-pill">2K / 4K HDR</span>
+            </div>
+            <div class="device-mockup duo-phone-wrap" role="button" tabindex="0" data-lightbox-index="2" aria-label="Zoom Download Format Sheet Screenshot">
+              <div class="device-camera" aria-hidden="true"></div>
+              <div class="device-screen">
+                <img src="assets/screenshots/download-sheet.jpg" alt="Vidmora Download Bottom Sheet Screenshot" loading="lazy" decoding="async" />
+                <div class="screen-glare" aria-hidden="true"></div>
+                <span class="screenshot-zoom-hint" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                </span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Interactive 6-Screen App Tour (All Real Screenshots) -->
+    <section class="section section--tight" id="app-tour">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow-badge" data-i18n="tour.eyebrow">Interactive App Tour</span>
+          <h2 class="section-title" data-i18n="tour.title">See Every Screen Inside Vidmora</h2>
+          <p class="section-subtitle" data-i18n="tour.sub">
+            Tap any screen below to explore Vidmora’s real search, player, format selector, live downloader, and offline library.
+          </p>
+        </div>
+
+        <div class="tour-shell reveal" data-screenshot-tour>
+          <div class="tour-list" role="tablist" aria-label="App Screens">
+            <button type="button" class="tour-item is-active" data-tour-idx="0" role="tab" aria-selected="true">
+              <span class="tour-num">01</span>
+              <span>
+                <strong class="tour-item-title" data-i18n="tour.s0.title">Smart Search &amp; Filters</strong>
+                <span class="tour-item-desc" data-i18n="tour.s0.desc">Filter cleanly across All, Videos, Shorts, and Channels with instant results and zero login.</span>
+              </span>
+            </button>
+            <button type="button" class="tour-item" data-tour-idx="1" role="tab" aria-selected="false">
+              <span class="tour-num">02</span>
+              <span>
+                <strong class="tour-item-title" data-i18n="tour.s1.title">Cinema Video Player</strong>
+                <span class="tour-item-desc" data-i18n="tour.s1.desc">Follow creators locally, save to Watch Later, and queue Up Next videos effortlessly.</span>
+              </span>
+            </button>
+            <button type="button" class="tour-item" data-tour-idx="2" role="tab" aria-selected="false">
+              <span class="tour-num">03</span>
+              <span>
+                <strong class="tour-item-title" data-i18n="tour.s2.title">Clean Format Bottom Sheet</strong>
+                <span class="tour-item-desc" data-i18n="tour.s2.desc">See real file sizes upfront before saving Fast Audio, 360p, 1080p, or higher formats.</span>
+              </span>
+            </button>
+            <button type="button" class="tour-item" data-tour-idx="3" role="tab" aria-selected="false">
+              <span class="tour-num">04</span>
+              <span>
+                <strong class="tour-item-title" data-i18n="tour.s3.title">High-Speed Live Downloader</strong>
+                <span class="tour-item-desc" data-i18n="tour.s3.desc">Track real-time download speed, ETA, and pause/resume anytime with smart queue controls.</span>
+              </span>
+            </button>
+            <button type="button" class="tour-item" data-tour-idx="4" role="tab" aria-selected="false">
+              <span class="tour-num">05</span>
+              <span>
+                <strong class="tour-item-title" data-i18n="tour.s4.title">Organized Offline Library</strong>
+                <span class="tour-item-desc" data-i18n="tour.s4.desc">Filter saved files by Videos or Music, ready to play offline in your device Gallery &amp; Player.</span>
+              </span>
+            </button>
+            <button type="button" class="tour-item" data-tour-idx="5" role="tab" aria-selected="false">
+              <span class="tour-num">06</span>
+              <span>
+                <strong class="tour-item-title" data-i18n="tour.s5.title">Dedicated Offline Music Player</strong>
+                <span class="tour-item-desc" data-i18n="tour.s5.desc">Built-in Equalizer, Playback Speed, Sleep Timer, and Queue — all styled in crisp Emerald.</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="tour-stage">
+            <div class="device-mockup tour-phone-frame" role="button" tabindex="0" data-tour-lightbox aria-label="Zoom Active Screenshot">
+              <div class="device-camera" aria-hidden="true"></div>
+              <div class="device-screen">
+                <img data-tour-img src="assets/screenshots/search-results.jpg" alt="Vidmora Search Results Screen" loading="lazy" decoding="async" />
+                <div class="screen-glare" aria-hidden="true"></div>
+                <span class="screenshot-zoom-hint" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+                </span>
+              </div>
+            </div>
+
+            <div class="tour-stage-controls">
+              <button type="button" class="tour-nav-btn" data-tour-prev aria-label="Previous Screenshot">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="15 18 9 12 15 6"></polyline></svg>
+              </button>
+              <div class="tour-dots" data-tour-dots aria-hidden="true">
+                <span class="tour-dot is-active"></span>
+                <span class="tour-dot"></span>
+                <span class="tour-dot"></span>
+                <span class="tour-dot"></span>
+                <span class="tour-dot"></span>
+                <span class="tour-dot"></span>
+              </div>
+              <button type="button" class="tour-nav-btn" data-tour-next aria-label="Next Screenshot">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="9 18 15 12 9 6"></polyline></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Stats Row -->
     <section class="section section--tight">
       <div class="container grid-4">
         <div class="glass-card spotlight-card stat-card reveal">
@@ -244,86 +376,74 @@
       </div>
     </section>
 
-    <!-- Bento Features Showcase -->
+    <!-- 6. Capabilities & Formats Icon Grid (Reference Middle Grid Inspired) -->
     <section class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="eyebrow-badge" data-i18n="home.featEyebrow">Why Choose Vidmora</span>
-          <h2 class="section-title" data-i18n="home.featTitle">Everything Snaptube Users Love — Reimagined Faster &amp; Cleaner</h2>
-          <p class="section-subtitle" data-i18n="home.featSub">
-            Engineered from the ground up for effortless Android streaming, instant offline saving, and complete control over your data.
+          <span class="eyebrow-badge" data-i18n="cap.eyebrow">Everything You Need</span>
+          <h2 class="section-title" data-i18n="cap.title">Stream &amp; Save Video, Music &amp; Shorts</h2>
+          <p class="section-subtitle" data-i18n="cap.sub">
+            One lightweight Android app packed with fast video streaming, format conversion, and smart offline playback.
           </p>
         </div>
 
-        <div class="bento-grid">
-          <article class="glass-card spotlight-card bento-card bento-span-7 reveal">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-            </div>
-            <h3 class="card-title" data-i18n="bento.1.title">Blazing-Fast 4K &amp; Audio Downloader</h3>
-            <p class="card-desc" data-i18n="bento.1.desc">
-              Save any video in up to 4K Ultra HD quality, or download audio in top quality — all saved directly to your phone Gallery and Music app.
-            </p>
-            <div class="tag-row">
-              <span class="tag-pill">4K Ultra HD</span>
-              <span class="tag-pill">1080p FHD</span>
-              <span class="tag-pill">320kbps Audio</span>
-              <span class="tag-pill">Wi-Fi Only</span>
-            </div>
-            <div class="bento-artwork">
-              <img src="assets/images/feature-downloader.png" alt="Vidmora Fast Downloader Illustration" loading="lazy" decoding="async" />
-            </div>
-          </article>
-
-          <article class="glass-card spotlight-card bento-card bento-span-5 reveal" style="--delay: 100ms;">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-            </div>
-            <h3 class="card-title" data-i18n="bento.2.title">Guest-First Privacy Vault</h3>
-            <p class="card-desc" data-i18n="bento.2.desc">
-              No sign-in walls. No analytics or cloud tracking. Your watch history, liked videos, playlists, and downloads never leave your phone.
-            </p>
-            <div class="bento-artwork">
-              <img src="assets/images/feature-player.png" alt="Vidmora Cleaner Privacy Illustration" loading="lazy" decoding="async" />
-            </div>
-          </article>
-
-          <article class="glass-card spotlight-card bento-card bento-span-5 reveal" style="--delay: 140ms;">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
-            </div>
-            <h3 class="card-title" data-i18n="bento.3.title">Cinema Gesture Player &amp; Ambient Glow</h3>
-            <p class="card-desc" data-i18n="bento.3.desc">
-              Swipe left or right for brightness and volume, double-tap to seek, press-and-hold for instant 2× speed, and enjoy immersive Ambient Mode.
-            </p>
-            <div class="bento-artwork">
-              <img src="assets/images/feature-engine.png" alt="Vidmora Smart Player Engine Illustration" loading="lazy" decoding="async" />
-            </div>
-          </article>
-
-          <article class="glass-card spotlight-card bento-card bento-span-7 reveal" style="--delay: 200ms;">
-            <div class="card-icon">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="7" y="2" width="10" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
-            </div>
-            <h3 class="card-title" data-i18n="bento.4.title">Shorts Shelf &amp; Smart Personalization</h3>
-            <p class="card-desc" data-i18n="bento.4.desc">
-              Pick your favorite topics once and enjoy a tailored discovery feed plus a dedicated full-screen vertical Shorts player.
-            </p>
-            <div class="tag-row">
-              <span class="tag-pill">Shorts 9:16</span>
-              <span class="tag-pill">10+ Categories</span>
-              <span class="tag-pill">Share Receiver</span>
-            </div>
-            <div class="bento-artwork">
-              <img src="assets/images/feature-discovery.png" alt="Vidmora Smarter Discovery Illustration" loading="lazy" decoding="async" />
-            </div>
-          </article>
+        <div class="capability-grid">
+          <div class="capability-tile reveal">
+            <div class="capability-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg></div>
+            <div class="capability-name" data-i18n="cap.t1">HD &amp; 4K Video</div>
+            <div class="capability-sub">360p – 2160p</div>
+          </div>
+          <div class="capability-tile reveal" style="--delay:40ms;">
+            <div class="capability-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="7" y="2" width="10" height="20" rx="2"></rect><polygon points="10 9 15 12 10 15 10 9"></polygon></svg></div>
+            <div class="capability-name" data-i18n="cap.t2">Vertical Shorts</div>
+            <div class="capability-sub">9:16 Fullscreen</div>
+          </div>
+          <div class="capability-tile reveal" style="--delay:80ms;">
+            <div class="capability-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18V5l12-2v13"></path><circle cx="6" cy="18" r="3"></circle><circle cx="18" cy="16" r="3"></circle></svg></div>
+            <div class="capability-name" data-i18n="cap.t3">Audio Saver</div>
+            <div class="capability-sub">MP3 / M4A 320k</div>
+          </div>
+          <div class="capability-tile reveal" style="--delay:120ms;">
+            <div class="capability-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg></div>
+            <div class="capability-name" data-i18n="cap.t4">Subtitles</div>
+            <div class="capability-sub">Multi-Language</div>
+          </div>
+          <div class="capability-tile reveal" style="--delay:160ms;">
+            <div class="capability-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg></div>
+            <div class="capability-name" data-i18n="cap.t5">Playlists</div>
+            <div class="capability-sub">Local Queues</div>
+          </div>
+          <div class="capability-tile reveal" style="--delay:60ms;">
+            <div class="capability-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"></path><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path></svg></div>
+            <div class="capability-name" data-i18n="cap.t6">Background Play</div>
+            <div class="capability-sub">Screen-Off Audio</div>
+          </div>
+          <div class="capability-tile reveal" style="--delay:100ms;">
+            <div class="capability-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line></svg></div>
+            <div class="capability-name" data-i18n="cap.t7">Ambient Glow</div>
+            <div class="capability-sub">Gesture Player</div>
+          </div>
+          <div class="capability-tile reveal" style="--delay:140ms;">
+            <div class="capability-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg></div>
+            <div class="capability-name" data-i18n="cap.t8">Link Receiver</div>
+            <div class="capability-sub">Instant Share</div>
+          </div>
+          <div class="capability-tile reveal" style="--delay:180ms;">
+            <div class="capability-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12.55a11 11 0 0 1 14.08 0"></path><path d="M1.42 9a16 16 0 0 1 21.16 0"></path><path d="M8.53 16.11a6 6 0 0 1 6.95 0"></path><line x1="12" y1="20" x2="12.01" y2="20"></line></svg></div>
+            <div class="capability-name" data-i18n="cap.t9">Wi-Fi Only Mode</div>
+            <div class="capability-sub">Data Saver</div>
+          </div>
+          <div class="capability-tile reveal" style="--delay:220ms;">
+            <div class="capability-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg></div>
+            <div class="capability-name" data-i18n="cap.t10">Zero Trackers</div>
+            <div class="capability-sub">100% Local Vault</div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Interactive Quality & Format Simulator -->
-    <section class="section">
+    <!-- 7. Interactive Quality & Format Simulator -->
+    <section class="section section--tight">
       <div class="container">
         <div class="simulator-shell reveal" data-simulator>
           <div>
@@ -375,7 +495,71 @@
       </div>
     </section>
 
-    <!-- 3-Step Installation Preview -->
+    <!-- 8. High-Contrast FAQ Band (Reference Dark FAQ Section Inspired) -->
+    <section class="faq-contrast-band">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" data-i18n="home.faqTitle">Quick Answers Before You Download</h2>
+          <p class="section-subtitle" data-i18n="home.faqSub">Clear, honest answers about safety, APK installation, and offline quality.</p>
+        </div>
+
+        <div class="faq-contrast-grid reveal" data-faq-list>
+          <div class="faq-item is-open">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span data-i18n="faq.q2">Why is Vidmora not listed on the Google Play Store?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </button>
+            <div class="faq-answer-wrap">
+              <div class="faq-answer-inner">
+                <p data-i18n="faq.a2">Just like Snaptube, Google Play policies do not permit apps that allow saving videos directly from third-party streaming platforms. That is why we distribute the verified official APK directly here.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item is-open">
+            <button type="button" class="faq-question" aria-expanded="true">
+              <span data-i18n="faq.q3">Is the Vidmora APK safe to install on my phone?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </button>
+            <div class="faq-answer-wrap">
+              <div class="faq-answer-inner">
+                <p data-i18n="faq.a3">Absolutely. Vidmora requires no special device access, collects zero personal data, and every official download includes a Security Verification Code so you know the file is genuine.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq.q1">Is Vidmora completely free to use?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </button>
+            <div class="faq-answer-wrap">
+              <div class="faq-answer-inner">
+                <p data-i18n="faq.a1">Yes! Vidmora is 100% free with no subscriptions, no paywalled resolutions, and zero ads.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span data-i18n="faq.q6">Do I need to sign in with a Google account?</span>
+              <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
+            </button>
+            <div class="faq-answer-wrap">
+              <div class="faq-answer-inner">
+                <p data-i18n="faq.a6">Never. Vidmora is guest-first — you can search, follow channels, build playlists, and save Watch Later queues locally without creating or connecting any account.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align:center; margin-top:2rem;">
+          <a href="faq.html" class="btn btn--primary" data-i18n="home.faqMore">Browse All FAQs →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. 3-Step Installation Preview -->
     <section class="section">
       <div class="container">
         <div class="section-header reveal">
@@ -416,69 +600,48 @@
       </div>
     </section>
 
-    <!-- Mini FAQ Preview -->
-    <section class="section">
+    <!-- 10. About Vidmora Dark Showcase & Final Download CTA -->
+    <section class="about-showcase-band">
       <div class="container">
-        <div class="section-header reveal">
-          <h2 class="section-title" data-i18n="home.faqTitle">Quick Answers Before You Download</h2>
-        </div>
+        <div class="about-showcase-inner reveal-scale">
+          <div class="about-showcase-logo">
+            <img src="assets/images/vidmora-logo.png" alt="Vidmora Official Logo" />
+          </div>
+          <h2 data-i18n="home.aboutTitle">About Vidmora</h2>
+          <div class="about-rating-pill">
+            <span style="color:#f5c542;">★★★★★</span>
+            <span data-i18n="home.aboutBadge">Guest-First Android App • Zero Ads • Pure Local Privacy</span>
+          </div>
+          <p style="color:#b7c9bd; font-size:0.98rem; line-height:1.75; max-width:680px; margin-inline:auto;" data-i18n="home.aboutDesc">
+            Vidmora is a modern, lightweight Android video streaming and offline downloader built for users who want speed, 4K clarity, and full privacy without annoying popups or mandatory logins.
+          </p>
 
-        <div class="faq-list reveal" data-faq-list>
-          <div class="faq-item is-open">
-            <button type="button" class="faq-question" aria-expanded="true">
-              <span data-i18n="faq.q2">Why is Vidmora not listed on the Google Play Store?</span>
-              <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
-            </button>
-            <div class="faq-answer-wrap">
-              <div class="faq-answer-inner">
-                <p data-i18n="faq.a2">Just like Snaptube, Google Play policies do not permit apps that allow saving videos directly from third-party streaming platforms. That is why we distribute the verified official APK directly here.</p>
-              </div>
+          <div class="about-highlights-grid">
+            <div class="about-highlight-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="home.aboutH1">Stream &amp; download up to 4K 60fps video or 320kbps MP3/M4A audio</span>
+            </div>
+            <div class="about-highlight-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="home.aboutH2">Dedicated Offline Music Player with Equalizer, Speed &amp; Sleep Timer</span>
+            </div>
+            <div class="about-highlight-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="home.aboutH3">Zero accounts, zero analytics, and 100% local watch history vault</span>
+            </div>
+            <div class="about-highlight-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"></polyline></svg>
+              <span data-i18n="home.aboutH4">AMOLED Pure Black + Emerald Green + 6 custom accent themes</span>
             </div>
           </div>
 
-          <div class="faq-item">
-            <button type="button" class="faq-question" aria-expanded="false">
-              <span data-i18n="faq.q3">Is the Vidmora APK safe to install on my phone?</span>
-              <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
-            </button>
-            <div class="faq-answer-wrap">
-              <div class="faq-answer-inner">
-                <p data-i18n="faq.a3">Absolutely. Vidmora requires no special device access, collects zero personal data, and every official download includes a Security Verification Code so you know the file is genuine.</p>
-              </div>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button type="button" class="faq-question" aria-expanded="false">
-              <span data-i18n="faq.q1">Is Vidmora completely free to use?</span>
-              <span class="faq-chevron" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></span>
-            </button>
-            <div class="faq-answer-wrap">
-              <div class="faq-answer-inner">
-                <p data-i18n="faq.a1">Yes! Vidmora is 100% free with no subscriptions, no paywalled resolutions, and zero ads.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div style="text-align:center; margin-top:1.75rem;">
-          <a href="faq.html" class="btn btn--glass" data-i18n="home.faqMore">Browse All FAQs →</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Final CTA Banner -->
-    <section class="section">
-      <div class="container">
-        <div class="cta-banner reveal-scale">
-          <h2 data-i18n="cta.title">Ready for Ad-Free Streaming &amp; 4K Downloads?</h2>
-          <p data-i18n="cta.desc">Join thousands of Android users enjoying fast, private, and limitless media with Vidmora v1.1.</p>
           <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.9rem;">
             <a href="download.html" class="btn btn--primary btn--lg btn-shimmer magnetic-btn" data-apk-download>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
               <span data-i18n="home.btnDownload">Download Vidmora APK</span>
               <span class="mono" data-config="version">v1.1</span>
             </a>
-            <a href="features.html" class="btn btn--glass btn--lg" data-i18n="home.btnFeatures">Explore Features</a>
+            <a href="features.html" class="btn btn--glass btn--lg" style="color:#ffffff; border-color:rgba(255,255,255,0.22); background:rgba(255,255,255,0.06);" data-i18n="home.btnFeatures">Explore Features</a>
           </div>
         </div>
       </div>
@@ -520,7 +683,8 @@
           <h4 data-i18n="footer.col3">Legal &amp; Trust</h4>
           <ul class="footer-links">
             <li><a href="about.html" data-i18n="nav.about">About</a></li>
-            <li><a href="privacy.html" data-i18n="nav.privacy">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="privacy.html" data-i18n="nav.privacy">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
           </ul>
         </div>
       </div>
@@ -549,6 +713,24 @@
       <div style="display:flex; flex-direction:column; gap:0.6rem;">
         <a href="https://github.com/orgo-talukder/Vidmora-app/releases/download/v1.1/Vidmora_v1.1.apk" class="btn btn--primary btn-shimmer" data-apk-download data-i18n="home.btnDownload">Download Vidmora APK</a>
         <button type="button" class="btn btn--glass btn--sm" data-copy-apk-url data-i18n="dl.copyLink">Copy Direct APK Link</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Screenshot Fullscreen Lightbox Modal -->
+  <div id="screenshot-lightbox" class="lightbox-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-label="App Screenshot Preview">
+    <button type="button" class="lightbox-close" data-lightbox-close aria-label="Close Preview">✕</button>
+    <div class="lightbox-shell">
+      <img class="lightbox-img" data-lightbox-img src="assets/screenshots/video-player.jpg" alt="Vidmora App Screenshot Preview" />
+      <div class="lightbox-caption" data-lightbox-caption>Cinema Video Player</div>
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-btn" data-lightbox-prev aria-label="Previous Screenshot">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+        <span class="mono" style="color:#a9bdb0; font-size:0.82rem;" data-lightbox-counter>1 / 6</span>
+        <button type="button" class="lightbox-btn" data-lightbox-next aria-label="Next Screenshot">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
       </div>
     </div>
   </div>

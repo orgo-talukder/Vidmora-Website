@@ -309,10 +309,212 @@
     });
   }
 
+  /* ---------- 5. Real Screenshot Catalog, Duo Toggle, App Tour & Lightbox ---------- */
+  const SCREENSHOT_CATALOG = [
+    {
+      src: 'assets/screenshots/search-results.jpg',
+      alt: 'Vidmora Smart Search & Filters Screen',
+      titleEn: 'Smart Search & Filters — All, Videos, Shorts & Channels',
+      titleBn: 'স্মার্ট সার্চ ও ফিল্টার — অল, ভিডিও, শর্টস ও চ্যানেল'
+    },
+    {
+      src: 'assets/screenshots/video-player.jpg',
+      alt: 'Vidmora HD Video Player Screen',
+      titleEn: 'Cinema Video Player — Up Next, Watch Later & Local Follow',
+      titleBn: 'সিনেমা ভিডিও প্লেয়ার — আপ নেক্সট, ওয়াচ লেটার ও লোকাল ফলো'
+    },
+    {
+      src: 'assets/screenshots/download-sheet.jpg',
+      alt: 'Vidmora Download Bottom Sheet Screen',
+      titleEn: 'All Sizes & Formats — Fast Audio, 360p, 1080p & 4K',
+      titleBn: 'সব সাইজ ও ফরম্যাট — ফাস্ট অডিও, 360p, 1080p ও 4K'
+    },
+    {
+      src: 'assets/screenshots/downloading.jpg',
+      alt: 'Vidmora Live Downloading Screen',
+      titleEn: 'Live High-Speed Downloader — Real-Time Speed & Pause Controls',
+      titleBn: 'লাইভ হাই-স্পিড ডাউনলোডার — রিয়েল-টাইম স্পিড ও পজ কন্ট্রোল'
+    },
+    {
+      src: 'assets/screenshots/downloads-complete.jpg',
+      alt: 'Vidmora Completed Offline Library Screen',
+      titleEn: 'Organized Offline Library — Videos & Music Saved on Device',
+      titleBn: 'গোছানো অফলাইন লাইব্রেরি — ফোনে সেভ করা ভিডিও ও মিউজিক'
+    },
+    {
+      src: 'assets/screenshots/music-player.jpg',
+      alt: 'Vidmora Offline Music Player Screen',
+      titleEn: 'Offline Music Player — Equalizer, Playback Speed & Sleep Timer',
+      titleBn: 'অফলাইন মিউজিক প্লেয়ার — ইকুয়ালাইজার, স্পিড ও স্লিপ টাইমার'
+    }
+  ];
+
+  function animateScreenSwap(imgEl, nextSrc, nextAlt) {
+    if (!imgEl) return;
+    imgEl.classList.remove('is-screen-switching');
+    void imgEl.offsetWidth;
+    imgEl.setAttribute('src', nextSrc);
+    if (nextAlt) imgEl.setAttribute('alt', nextAlt);
+    imgEl.classList.add('is-screen-switching');
+  }
+
+  function initDuoShowcase() {
+    const modeBtns = document.querySelectorAll('[data-duo-mode]');
+    const duoImg = document.querySelector('[data-duo-img]');
+    const duoLightbox = document.querySelector('[data-duo-lightbox]');
+    if (!modeBtns.length || !duoImg) return;
+
+    modeBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const mode = btn.getAttribute('data-duo-mode');
+        const idx = mode === 'music' ? 5 : 1;
+        const entry = SCREENSHOT_CATALOG[idx];
+        modeBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+        animateScreenSwap(duoImg, entry.src, entry.alt);
+        if (duoLightbox) duoLightbox.setAttribute('data-lightbox-index', String(idx));
+      });
+    });
+  }
+
+  function initScreenshotTour() {
+    const root = document.querySelector('[data-screenshot-tour]');
+    if (!root) return;
+
+    const items = Array.from(root.querySelectorAll('[data-tour-idx]'));
+    const dots = Array.from(root.querySelectorAll('.tour-dot'));
+    const imgEl = root.querySelector('[data-tour-img]');
+    const lightboxTrigger = root.querySelector('[data-tour-lightbox]');
+    const prevBtn = root.querySelector('[data-tour-prev]');
+    const nextBtn = root.querySelector('[data-tour-next]');
+
+    let current = 0;
+    let autoTimer = null;
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const select = (idx, animate = true) => {
+      current = (idx + SCREENSHOT_CATALOG.length) % SCREENSHOT_CATALOG.length;
+      const entry = SCREENSHOT_CATALOG[current];
+
+      items.forEach((item, i) => {
+        const active = i === current;
+        item.classList.toggle('is-active', active);
+        item.setAttribute('aria-selected', String(active));
+      });
+      dots.forEach((dot, i) => dot.classList.toggle('is-active', i === current));
+      if (lightboxTrigger) lightboxTrigger.setAttribute('data-lightbox-index', String(current));
+
+      if (animate) {
+        animateScreenSwap(imgEl, entry.src, entry.alt);
+      } else if (imgEl) {
+        imgEl.setAttribute('src', entry.src);
+        imgEl.setAttribute('alt', entry.alt);
+      }
+    };
+
+    const startAuto = () => {
+      if (reducedMotion) return;
+      clearInterval(autoTimer);
+      autoTimer = setInterval(() => select(current + 1), 4800);
+    };
+
+    const stopAuto = () => clearInterval(autoTimer);
+
+    items.forEach((item) => {
+      item.addEventListener('click', () => {
+        select(Number(item.getAttribute('data-tour-idx') || 0));
+        startAuto();
+      });
+    });
+
+    prevBtn?.addEventListener('click', () => {
+      select(current - 1);
+      startAuto();
+    });
+
+    nextBtn?.addEventListener('click', () => {
+      select(current + 1);
+      startAuto();
+    });
+
+    root.addEventListener('mouseenter', stopAuto);
+    root.addEventListener('mouseleave', startAuto);
+
+    select(0, false);
+    startAuto();
+  }
+
+  function initLightbox() {
+    const modal = document.getElementById('screenshot-lightbox');
+    if (!modal) return;
+
+    const imgEl = modal.querySelector('[data-lightbox-img]');
+    const captionEl = modal.querySelector('[data-lightbox-caption]');
+    const counterEl = modal.querySelector('[data-lightbox-counter]');
+    const closeBtn = modal.querySelector('[data-lightbox-close]');
+    const prevBtn = modal.querySelector('[data-lightbox-prev]');
+    const nextBtn = modal.querySelector('[data-lightbox-next]');
+    let activeIdx = 0;
+
+    const render = (idx) => {
+      activeIdx = (idx + SCREENSHOT_CATALOG.length) % SCREENSHOT_CATALOG.length;
+      const entry = SCREENSHOT_CATALOG[activeIdx];
+      const lang = document.documentElement.lang || 'en';
+      if (imgEl) {
+        imgEl.setAttribute('src', entry.src);
+        imgEl.setAttribute('alt', entry.alt);
+      }
+      if (captionEl) captionEl.textContent = lang === 'bn' ? entry.titleBn : entry.titleEn;
+      if (counterEl) counterEl.textContent = `${activeIdx + 1} / ${SCREENSHOT_CATALOG.length}`;
+    };
+
+    const open = (idx) => {
+      render(idx);
+      modal.classList.add('is-open');
+      modal.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+    };
+
+    const close = () => {
+      modal.classList.remove('is-open');
+      modal.setAttribute('aria-hidden', 'true');
+      document.body.style.overflow = '';
+    };
+
+    document.querySelectorAll('[data-lightbox-index]').forEach((trigger) => {
+      trigger.addEventListener('click', () => {
+        const idx = Number(trigger.getAttribute('data-lightbox-index') || 0);
+        open(idx);
+      });
+      trigger.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          const idx = Number(trigger.getAttribute('data-lightbox-index') || 0);
+          open(idx);
+        }
+      });
+    });
+
+    closeBtn?.addEventListener('click', close);
+    prevBtn?.addEventListener('click', () => render(activeIdx - 1));
+    nextBtn?.addEventListener('click', () => render(activeIdx + 1));
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) close();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (!modal.classList.contains('is-open')) return;
+      if (e.key === 'Escape') close();
+      if (e.key === 'ArrowLeft') render(activeIdx - 1);
+      if (e.key === 'ArrowRight') render(activeIdx + 1);
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     initSimulator();
     initInstallStepper();
     initFaq();
     initCopyAndModal();
+    initDuoShowcase();
+    initScreenshotTour();
+    initLightbox();
   });
 })();
