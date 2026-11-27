@@ -2574,3 +2574,24 @@
 .lightbox-close:hover {
   background: var(--accent);
 }
+
+
+/* ── 1000+ Sites card overrides ───────────────────────── */
+.site-card--more {
+  background: var(--accent, #00a86b);
+  border-color: var(--accent, #00a86b);
+}
+
+.site-more-count {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+  color: #ffffff;
+  letter-spacing: -0.5px;
+  margin-bottom: 2px;
+}
+
+.site-card--more .site-name {
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 700;
+}
