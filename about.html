@@ -6,6 +6,10 @@
   <title>About Vidmora — Guest-First Android Video &amp; Download Platform</title>
   <meta name="description" content="Learn about Vidmora's mission: building a clean, ad-free, privacy-respecting Android video streaming and offline download app." />
   <link rel="icon" type="image/png" href="assets/images/vidmora-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" href="css/tokens.css" as="style" />
+  <link rel="preload" href="assets/images/vidmora-logo.png" as="image" />
   <link rel="stylesheet" href="css/tokens.css" />
   <link rel="stylesheet" href="css/layout.css" />
   <link rel="stylesheet" href="css/components.css" />
@@ -97,7 +101,7 @@
     <section id="contact" class="section">
       <div class="container">
         <div class="cta-banner reveal-scale">
-          <img src="assets/images/vidmora-logo.png" alt="Vidmora" style="width:58px; height:58px; margin:0 auto 1rem;" />
+          <img src="assets/images/vidmora-logo.png" alt="Vidmora" style="width:58px; height:58px; margin:0 auto 1rem;" loading="lazy" decoding="async" />
           <h2 data-i18n="about.contactTitle">Get in Touch</h2>
           <p data-i18n="about.contactDesc">Have feedback, spotted a bug, or want to suggest a feature for the next Vidmora update? Reach our team anytime.</p>
           <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:0.85rem;">
@@ -130,9 +134,9 @@
     </div>
   </footer>
 
-  <script src="js/config.js"></script>
-  <script src="js/i18n.js"></script>
-  <script src="js/main.js"></script>
-  <script src="js/interactive.js"></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/interactive.js" defer></script>
 </body>
 </html>

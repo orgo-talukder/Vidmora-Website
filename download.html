@@ -6,6 +6,10 @@
   <title>Download Vidmora APK v1.1 — Official Android Installer &amp; Guide</title>
   <meta name="description" content="Download the official verified Vidmora APK for Android 7.0+. Includes Security Verification Code, QR code, and 3-step easy installation guide." />
   <link rel="icon" type="image/png" href="assets/images/vidmora-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" href="css/tokens.css" as="style" />
+  <link rel="preload" href="assets/images/vidmora-logo.png" as="image" />
   <link rel="stylesheet" href="css/tokens.css" />
   <link rel="stylesheet" href="css/layout.css" />
   <link rel="stylesheet" href="css/components.css" />
@@ -152,7 +156,7 @@
 
           <div class="stepper-stage">
             <span class="eyebrow-badge" data-stage-step>STEP 01</span>
-            <img data-stage-img src="assets/images/feature-downloader.png" alt="Step preview" style="height:145px; width:auto; border-radius:16px;" />
+            <img data-stage-img src="assets/images/feature-downloader.png" alt="Step preview" loading="lazy" decoding="async" style="height:145px; width:auto; border-radius:16px;" />
             <h3 data-stage-title style="font-family:var(--font-display); font-size:1.3rem;">Download the Official Vidmora APK</h3>
             <p data-stage-desc style="font-size:0.93rem; color:var(--text-secondary); max-width:420px;"></p>
             <span class="tag-pill" data-stage-pill>Downloading Vidmora_v1.1.apk</span>
@@ -217,10 +221,10 @@
     </div>
   </footer>
 
-  <script src="js/config.js"></script>
-  <script src="js/i18n.js"></script>
-  <script src="js/main.js"></script>
-  <script src="js/qrcode.js"></script>
-  <script src="js/interactive.js"></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/qrcode.js" defer></script>
+  <script src="js/interactive.js" defer></script>
 </body>
 </html>
