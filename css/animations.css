@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Vidmora Official Website — Trending Modern Animations & Transitions
+   Vidmora Official Website — Refined Animations & Transitions
    ========================================================================== */
 
 /* Native Cross-Document Page Transitions */
@@ -8,100 +8,61 @@
 }
 
 ::view-transition-old(root) {
-  animation: pageFadeOut 220ms ease both;
+  animation: pageFadeOut 180ms ease both;
 }
 
 ::view-transition-new(root) {
-  animation: pageFadeIn 300ms var(--ease-spring) both;
+  animation: pageFadeIn 240ms ease both;
 }
 
 @keyframes pageFadeOut {
-  from { opacity: 1; transform: translateY(0); }
-  to   { opacity: 0; transform: translateY(-6px); }
+  from { opacity: 1; }
+  to   { opacity: 0; }
 }
 
 @keyframes pageFadeIn {
-  from { opacity: 0; transform: translateY(8px); }
-  to   { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; }
+  to   { opacity: 1; }
 }
 
-/* Aurora Floating Orbs */
+/* Aurora Background — very subtle, barely visible */
 @keyframes auroraDrift1 {
-  0%, 100% { transform: translate(0, 0) scale(1); }
-  50%      { transform: translate(45px, 35px) scale(1.08); }
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(30px, 20px); }
 }
 
 @keyframes auroraDrift2 {
-  0%, 100% { transform: translate(0, 0) scale(1); }
-  50%      { transform: translate(-40px, 50px) scale(1.1); }
+  0%, 100% { transform: translate(0, 0); }
+  50%      { transform: translate(-25px, 30px); }
 }
 
 .aurora-orb--1 {
-  animation: auroraDrift1 16s ease-in-out infinite;
+  animation: auroraDrift1 24s ease-in-out infinite;
 }
 
 .aurora-orb--2 {
-  animation: auroraDrift2 20s ease-in-out infinite;
+  animation: auroraDrift2 30s ease-in-out infinite;
 }
 
-/* Live Status Pulse */
+/* Live Status Dot — simple, no glow */
 @keyframes pulseRing {
-  0%   { box-shadow: 0 0 0 0 rgba(50, 215, 91, 0.7); }
-  70%  { box-shadow: 0 0 0 9px rgba(50, 215, 91, 0); }
-  100% { box-shadow: 0 0 0 0 rgba(50, 215, 91, 0); }
+  0%   { opacity: 1; }
+  50%  { opacity: 0.4; }
+  100% { opacity: 1; }
 }
 
 .live-dot {
-  animation: pulseRing 2.2s infinite;
+  animation: pulseRing 2.4s ease-in-out infinite;
 }
 
-/* Liquid Shimmer Effect on Primary CTA */
-.btn-shimmer::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: -130%;
-  width: 65%;
-  height: 100%;
-  background: linear-gradient(
-    110deg,
-    transparent 0%,
-    rgba(255, 255, 255, 0.36) 50%,
-    transparent 100%
-  );
-  transform: skewX(-20deg);
-  transition: left 620ms var(--ease-spring);
-  pointer-events: none;
-}
-
-.btn-shimmer:hover::after {
-  left: 140%;
-}
-
-/* Floating Glass Badges */
-@keyframes floatSlow {
-  0%, 100% { transform: translateY(0px) translateZ(26px); }
-  50%      { transform: translateY(-9px) translateZ(26px); }
-}
-
-@keyframes floatReverse {
-  0%, 100% { transform: translateY(0px) translateZ(34px); }
-  50%      { transform: translateY(8px) translateZ(34px); }
-}
-
-.floating-badge--tl {
-  animation: floatSlow 4.5s ease-in-out infinite;
-}
-
-.floating-badge--tr {
-  animation: floatReverse 5.2s ease-in-out infinite;
-}
-
+/* Floating Glass Badges — removed (too flashy) */
+.floating-badge--tl,
+.floating-badge--tr,
 .floating-badge--bl {
-  animation: floatSlow 6s ease-in-out 0.8s infinite;
+  animation: none;
 }
 
-/* Download Sheet Progress Sweep inside Phone Mockup */
+/* Download Sheet Progress */
 @keyframes progressSweep {
   0%   { width: 22%; }
   65%  { width: 92%; }
@@ -109,7 +70,7 @@
 }
 
 .sheet-progress-fill {
-  animation: progressSweep 3.8s var(--ease-smooth) infinite;
+  animation: progressSweep 3.8s ease infinite;
 }
 
 /* Infinite Marquee */
@@ -119,34 +80,34 @@
 }
 
 .marquee-track {
-  animation: marqueeScroll 32s linear infinite;
+  animation: marqueeScroll 36s linear infinite;
 }
 
 .marquee-band:hover .marquee-track {
   animation-play-state: paused;
 }
 
-/* Scroll-Triggered Spring Reveals */
+/* Scroll-Triggered Reveals — clean fade, no spring bounce */
 .reveal {
   opacity: 0;
-  transform: translateY(26px);
-  transition: opacity var(--duration-slow) var(--ease-spring),
-              transform var(--duration-slow) var(--ease-spring);
+  transform: translateY(18px);
+  transition: opacity 500ms ease,
+              transform 500ms ease;
   transition-delay: var(--delay, 0ms);
 }
 
 .reveal-scale {
   opacity: 0;
-  transform: scale(0.95) translateY(18px);
-  transition: opacity var(--duration-slow) var(--ease-spring),
-              transform var(--duration-slow) var(--ease-spring);
+  transform: translateY(12px);
+  transition: opacity 500ms ease,
+              transform 500ms ease;
   transition-delay: var(--delay, 0ms);
 }
 
 .reveal.is-visible,
 .reveal-scale.is-visible {
   opacity: 1;
-  transform: translateY(0) scale(1);
+  transform: translateY(0);
 }
 
 /* Accessibility: Respect Reduced Motion */
@@ -166,3 +127,4 @@
     transform: none;
   }
 }
+
