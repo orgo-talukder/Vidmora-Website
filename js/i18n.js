@@ -23,7 +23,7 @@
       'footer.pkgLabel': 'Official Release:',
 
       /* Hero & Home */
-      'home.eyebrow': 'Official Release v1.0.0 • Android 7.0+',
+      'home.eyebrow': 'Official Release v{version} • Android 7.0+',
       'home.heroTitle': 'Stream Beyond Limits. <span class="gradient-text">Save Everything Offline.</span>',
       'home.heroDesc': 'Discover trending videos & Shorts, stream in silky-smooth HD, and download up to 4K video or crystal-clear audio — with zero login, zero ads, and complete privacy.',
       'home.btnDownload': 'Download Vidmora APK',
@@ -95,7 +95,7 @@
       'install.title': 'Install Vidmora APK in Under 60 Seconds',
       'install.sub': 'Like other popular media apps, Vidmora is downloaded directly from our official website — not the Google Play Store.',
       'install.s1.title': '1. Download Official APK',
-      'install.s1.desc': 'Tap the green Download APK button to save Vidmora_v1.0.apk (64.3 MB) directly to your Android device.',
+      'install.s1.desc': 'Tap the green Download APK button to save {apkFilename} ({apkSize}) directly to your Android device.',
       'install.s2.title': '2. Allow Apps from this Source',
       'install.s2.desc': 'Open the downloaded file and tap "Allow from this source" once when your phone asks for permission.',
       'install.s3.title': '3. Install & Complete Quick Setup',
@@ -106,7 +106,7 @@
       'home.faqTitle': 'Quick Answers Before You Download',
       'home.faqMore': 'Browse All FAQs →',
       'cta.title': 'Ready for Ad-Free Streaming & 4K Downloads?',
-      'cta.desc': 'Join thousands of Android users enjoying fast, private, and limitless media with Vidmora v1.0.0.',
+      'cta.desc': 'Join thousands of Android users enjoying fast, private, and limitless media with Vidmora v{version}.',
 
       /* Features Page */
       'feat.heroEyebrow': 'Complete Capabilities',
@@ -163,7 +163,7 @@
       'dl.thTarget': 'Latest Supported Android',
       'dl.thRoot': 'Special Permissions',
       'dl.noRoot': 'None — works on any standard phone',
-      'dl.clTitle': 'What\'s New — v1.0.0',
+      'dl.clTitle': 'What\'s New — v{version}',
       'dl.cl1': 'First public release with no-login streaming and a full-screen Shorts player.',
       'dl.cl2': 'Download videos in any quality from low-data to 4K, and save audio in high quality.',
       'dl.cl3': 'Gesture-based video player, ambient screen glow, background listening, and green AMOLED theme.',
@@ -245,7 +245,7 @@
       'footer.pkgLabel': 'অফিশিয়াল রিলিজ:',
 
       /* Hero & Home */
-      'home.eyebrow': 'অফিশিয়াল রিলিজ v1.0.0 • Android 7.0+',
+      'home.eyebrow': 'অফিশিয়াল রিলিজ v{version} • Android 7.0+',
       'home.heroTitle': 'সীমাহীন স্ট্রিমিং। <span class="gradient-text">ফুল স্পিডে অফলাইন সেভ।</span>',
       'home.heroDesc': 'ট্রেন্ডিং ভিডিও ও শর্টস দেখুন, ঝকঝকে HD স্ট্রিম করুন এবং 4K ভিডিও বা ক্রিস্টাল-ক্লিয়ার অডিও ডাউনলোড করুন — কোনো লগইন, বিজ্ঞাপন বা ট্র্যাকিং ছাড়াই।',
       'home.btnDownload': 'Vidmora APK ডাউনলোড করুন',
@@ -317,7 +317,7 @@
       'install.title': '১ মিনিটেরও কম সময়ে Vidmora APK ইনস্টল করুন',
       'install.sub': 'অন্যান্য জনপ্রিয় মিডিয়া অ্যাপের মতোই Vidmora Google Play Store-এ নেই — সরাসরি আমাদের অফিশিয়াল ওয়েবসাইট থেকেই নিরাপদ APK ডাউনলোড করা যায়।',
       'install.s1.title': '১. অফিশিয়াল APK ডাউনলোড করুন',
-      'install.s1.desc': 'সবুজ Download APK বাটনে ট্যাপ করে সরাসরি আপনার ফোনে Vidmora_v1.0.apk (৬৪.৩ MB) সেভ করুন।',
+      'install.s1.desc': 'সবুজ Download APK বাটনে ট্যাপ করে সরাসরি আপনার ফোনে {apkFilename} ({apkSize}) সেভ করুন।',
       'install.s2.title': '২. এই সোর্স থেকে অনুমতি দিন',
       'install.s2.desc': 'ডাউনলোড করা ফাইলটি খুলুন এবং ফোন যখন অনুমতি চাইবে তখন "Allow from this source" একবার ট্যাপ করুন।',
       'install.s3.title': '৩. ইনস্টল ও দ্রুত সেটআপ সম্পন্ন করুন',
@@ -328,7 +328,7 @@
       'home.faqTitle': 'ডাউনলোডের আগে সাধারণ কিছু প্রশ্নোত্তর',
       'home.faqMore': 'সব প্রশ্নোত্তর দেখুন →',
       'cta.title': 'অ্যাড-ফ্রি স্ট্রিমিং ও 4K ডাউনলোডের জন্য প্রস্তুত?',
-      'cta.desc': 'লগইন ছাড়াই দ্রুত, নিরাপদ ও সীমাহীন বিনোদন উপভোগ করতে আজই Vidmora v1.0.0 ডাউনলোড করুন।',
+      'cta.desc': 'লগইন ছাড়াই দ্রুত, নিরাপদ ও সীমাহীন বিনোদন উপভোগ করতে আজই Vidmora v{version} ডাউনলোড করুন।',
 
       /* Features Page */
       'feat.heroEyebrow': 'সম্পূর্ণ ফিচার তালিকা',
@@ -385,7 +385,7 @@
       'dl.thTarget': 'সর্বশেষ সাপোর্টেড Android',
       'dl.thRoot': 'বিশেষ পারমিশন',
       'dl.noRoot': 'লাগবে না — যেকোনো সাধারণ ফোনেই চলবে',
-      'dl.clTitle': 'নতুন কী কী থাকছে — v1.0.0',
+      'dl.clTitle': 'নতুন কী কী থাকছে — v{version}',
       'dl.cl1': 'লগইন-মুক্ত স্ট্রিমিং ও ফুল-স্ক্রিন শর্টস প্লেয়ারসহ Vidmora-র প্রথম পাবলিক রিলিজ।',
       'dl.cl2': 'ডেটা-সেভার থেকে শুরু করে 4K পর্যন্ত যেকোনো কোয়ালিটিতে ভিডিও এবং হাই-কোয়ালিটি অডিও ডাউনলোড সুবিধা।',
       'dl.cl3': 'সহজ গেসচার প্লেয়ার, Ambient গ্লো, ব্যাকগ্রাউন্ড প্লে এবং সবুজ AMOLED থিম।',
@@ -451,6 +451,17 @@
     }
   };
 
+  function interpolateRelease(text) {
+    const cfg = window.VIDMORA_CONFIG || {};
+    const version = cfg.version || '1.1';
+    const apkFilename = cfg.apkFilename || `Vidmora_v${version}.apk`;
+    const apkSize = cfg.apkSize || '64.4 MB';
+    return String(text)
+      .replace(/\{version\}/g, version)
+      .replace(/\{apkFilename\}/g, apkFilename)
+      .replace(/\{apkSize\}/g, apkSize);
+  }
+
   function applyLanguage(lang) {
     const chosen = TRANSLATIONS[lang] ? lang : 'en';
     const dict = TRANSLATIONS[chosen];
@@ -460,17 +471,17 @@
 
     document.querySelectorAll('[data-i18n]').forEach((el) => {
       const key = el.getAttribute('data-i18n');
-      if (dict[key] !== undefined) el.textContent = dict[key];
+      if (dict[key] !== undefined) el.textContent = interpolateRelease(dict[key]);
     });
 
     document.querySelectorAll('[data-i18n-html]').forEach((el) => {
       const key = el.getAttribute('data-i18n-html');
-      if (dict[key] !== undefined) el.innerHTML = dict[key];
+      if (dict[key] !== undefined) el.innerHTML = interpolateRelease(dict[key]);
     });
 
     document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
       const key = el.getAttribute('data-i18n-placeholder');
-      if (dict[key] !== undefined) el.setAttribute('placeholder', dict[key]);
+      if (dict[key] !== undefined) el.setAttribute('placeholder', interpolateRelease(dict[key]));
     });
 
     document.querySelectorAll('[data-lang-btn]').forEach((btn) => {
@@ -481,6 +492,8 @@
 
     window.dispatchEvent(new CustomEvent('vidmora:langchange', { detail: { lang: chosen } }));
   }
+
+  window.refreshVidmoraI18n = () => applyLanguage(document.documentElement.lang || 'en');
 
   document.addEventListener('DOMContentLoaded', () => {
     const saved = localStorage.getItem(LANG_KEY) || 'en';

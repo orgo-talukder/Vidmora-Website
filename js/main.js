@@ -23,7 +23,10 @@
       el.textContent = cfg.minAndroid;
     });
     document.querySelectorAll('[data-config="sha256"]').forEach((el) => {
-      el.textContent = cfg.sha256;
+      el.textContent = cfg.sha256 || 'Verified via official release';
+    });
+    document.querySelectorAll('[data-config="apkFilename"]').forEach((el) => {
+      el.textContent = cfg.apkFilename || `Vidmora_v${cfg.version}.apk`;
     });
     document.querySelectorAll('[data-apk-download]').forEach((link) => {
       link.setAttribute('href', cfg.apkUrl);
@@ -32,6 +35,34 @@
         link.setAttribute('rel', 'noopener noreferrer');
       }
     });
+    if (document.title.includes('Vidmora APK v')) {
+      document.title = document.title.replace(/Vidmora APK v[^\s—]+/, `Vidmora APK v${cfg.version}`);
+    }
+  }
+
+  async function syncReleaseMetadata() {
+    const cfg = window.VIDMORA_CONFIG;
+    if (!cfg) return;
+    try {
+      const resp = await fetch('release.json', { cache: 'no-cache' });
+      if (!resp.ok) return;
+      const data = await resp.json();
+      if (!data || !data.apkUrl) return;
+
+      if (data.version) cfg.version = String(data.version);
+      if (data.apkFilename) cfg.apkFilename = String(data.apkFilename);
+      if (data.apkSize) cfg.apkSize = String(data.apkSize);
+      if (data.apkUrl) cfg.apkUrl = String(data.apkUrl);
+      if (typeof data.sha256 === 'string') cfg.sha256 = data.sha256;
+      if (data.releaseDate) cfg.releaseDate = String(data.releaseDate);
+
+      applyConfigValues();
+      window.refreshVidmoraI18n?.();
+      window.refreshVidmoraQR?.();
+      window.refreshVidmoraStepper?.();
+    } catch {
+      // Keep config.js fallback silently if offline or file:// preview
+    }
   }
 
   /* ---------- Theme Toggle (Dark OLED Default / Light Mode) ---------- */
@@ -316,10 +347,11 @@
     document.querySelectorAll('[data-apk-download]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const lang = document.documentElement.lang || 'en';
+        const ver = window.VIDMORA_CONFIG?.version || '1.1';
         const msg =
           lang === 'bn'
-            ? 'Vidmora v1.0.0 APK ডাউনলোড শুরু হচ্ছে...'
-            : 'Starting Vidmora v1.0.0 APK download...';
+            ? `Vidmora v${ver} APK ডাউনলোড শুরু হচ্ছে...`
+            : `Starting Vidmora v${ver} APK download...`;
         window.showToast(msg);
       });
     });
@@ -327,6 +359,7 @@
 
   document.addEventListener('DOMContentLoaded', () => {
     applyConfigValues();
+    syncReleaseMetadata();
     initTheme();
     initNavigation();
     initScrollReveal();

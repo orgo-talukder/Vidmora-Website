@@ -114,16 +114,24 @@
     render();
   }
 
+  function getReleaseStrings() {
+    const cfg = window.VIDMORA_CONFIG || {};
+    const version = cfg.version || '1.1';
+    const apkFilename = cfg.apkFilename || `Vidmora_v${version}.apk`;
+    const apkSize = cfg.apkSize || '64.4 MB';
+    return { version, apkFilename, apkSize };
+  }
+
   /* ---------- 2. Interactive 3-Step Install Stepper (download.html) ---------- */
   const STEP_DATA = [
     {
       step: '01',
       titleEn: 'Download the Official Vidmora APK',
       titleBn: 'অফিশিয়াল Vidmora APK ডাউনলোড করুন',
-      descEn: 'Tap the Download APK button on this page. Your browser will safely fetch Vidmora_v1.0.apk (64.3 MB) directly to your Android Downloads folder.',
-      descBn: 'এই পেজের Download APK বাটনে ট্যাপ করুন। আপনার ব্রাউজার সরাসরি আপনার ফোনের Downloads ফোল্ডারে Vidmora_v1.0.apk (64.3 MB) সেভ করবে।',
-      pillEn: 'Downloading Vidmora_v1.0.apk • 100% Verified',
-      pillBn: 'ডাউনলোড হচ্ছে Vidmora_v1.0.apk • ১০০% নিরাপদ',
+      descEn: 'Tap the Download APK button on this page. Your browser will safely fetch {apkFilename} ({apkSize}) directly to your Android Downloads folder.',
+      descBn: 'এই পেজের Download APK বাটনে ট্যাপ করুন। আপনার ব্রাউজার সরাসরি আপনার ফোনের Downloads ফোল্ডারে {apkFilename} ({apkSize}) সেভ করবে।',
+      pillEn: 'Downloading {apkFilename} • 100% Verified',
+      pillBn: 'ডাউনলোড হচ্ছে {apkFilename} • ১০০% নিরাপদ',
       img: 'assets/images/feature-downloader.png'
     },
     {
@@ -163,14 +171,18 @@
     const render = () => {
       const lang = document.documentElement.lang || 'en';
       const data = STEP_DATA[current];
+      const { apkFilename, apkSize } = getReleaseStrings();
+      const fill = (s) => s.replace(/\{apkFilename\}/g, apkFilename).replace(/\{apkSize\}/g, apkSize);
 
       buttons.forEach((b, idx) => b.classList.toggle('is-active', idx === current));
       if (stageStep) stageStep.textContent = `STEP ${data.step}`;
-      if (stageTitle) stageTitle.textContent = lang === 'bn' ? data.titleBn : data.titleEn;
-      if (stageDesc) stageDesc.textContent = lang === 'bn' ? data.descBn : data.descEn;
-      if (stagePill) stagePill.textContent = lang === 'bn' ? data.pillBn : data.pillEn;
+      if (stageTitle) stageTitle.textContent = fill(lang === 'bn' ? data.titleBn : data.titleEn);
+      if (stageDesc) stageDesc.textContent = fill(lang === 'bn' ? data.descBn : data.descEn);
+      if (stagePill) stagePill.textContent = fill(lang === 'bn' ? data.pillBn : data.pillEn);
       if (stageImg) stageImg.setAttribute('src', data.img);
     };
+
+    window.refreshVidmoraStepper = render;
 
     buttons.forEach((btn, idx) => {
       btn.addEventListener('click', () => {
@@ -240,12 +252,14 @@
   /* ---------- 4. Real QR Code Rendering, Copy Code / Direct Link & Modal ---------- */
   function initQrCodes() {
     if (!window.VidmoraQR) return;
-    const rawUrl = window.VIDMORA_CONFIG?.apkUrl || 'https://github.com/orgo-talukder/Vidmora-app/releases/latest/download/Vidmora_v1.0.apk';
+    const rawUrl = window.VIDMORA_CONFIG?.apkUrl || 'https://github.com/orgo-talukder/Vidmora-app/releases/latest';
     const fullUrl = new URL(rawUrl, window.location.href).href;
     document.querySelectorAll('[data-qr-container]').forEach((container) => {
+      container.innerHTML = '';
       window.VidmoraQR.renderInto(container, fullUrl);
     });
   }
+  window.refreshVidmoraQR = initQrCodes;
 
   function initCopyAndModal() {
     initQrCodes();
@@ -284,7 +298,7 @@
     });
 
     copyUrlBtn?.addEventListener('click', async () => {
-      const fullUrl = new URL(window.VIDMORA_CONFIG?.apkUrl || 'downloads/Vidmora_v1.0.apk', window.location.href).href;
+      const fullUrl = new URL(window.VIDMORA_CONFIG?.apkUrl || 'download.html', window.location.href).href;
       try {
         await navigator.clipboard.writeText(fullUrl);
         const lang = document.documentElement.lang || 'en';
