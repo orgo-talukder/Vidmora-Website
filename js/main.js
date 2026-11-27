@@ -55,33 +55,61 @@
     }
   }
 
+  function applyReleaseData(cfg, data) {
+    if (data.apkUrl) {
+      cfg.apkUrl = String(data.apkUrl);
+      const derived = deriveReleaseFromUrl(cfg.apkUrl);
+      cfg._explicitVersion = Boolean(data.version);
+      cfg._explicitFilename = Boolean(data.apkFilename);
+      if (derived.version) cfg.version = derived.version;
+      if (derived.apkFilename) cfg.apkFilename = derived.apkFilename;
+    }
+    if (data.version) cfg.version = String(data.version);
+    if (data.apkFilename) cfg.apkFilename = String(data.apkFilename);
+    if (data.apkSize) cfg.apkSize = String(data.apkSize);
+    if (typeof data.sha256 === 'string') cfg.sha256 = data.sha256;
+    if (data.releaseDate) cfg.releaseDate = String(data.releaseDate);
+
+    applyConfigValues();
+    window.refreshVidmoraI18n?.();
+    window.refreshVidmoraQR?.();
+    window.refreshVidmoraStepper?.();
+  }
+
   async function syncReleaseMetadata() {
     const cfg = window.VIDMORA_CONFIG;
     if (!cfg) return;
+    const CACHE_KEY = 'vidmora_release_cache';
+    const CACHE_TIME_KEY = 'vidmora_release_cache_time';
+    const ONE_HOUR = 3600000;
+
+    try {
+      const cached = localStorage.getItem(CACHE_KEY);
+      const cacheTime = localStorage.getItem(CACHE_TIME_KEY);
+      if (cached && cacheTime && Date.now() - Number(cacheTime) < ONE_HOUR) {
+        const parsed = JSON.parse(cached);
+        if (parsed && parsed.apkUrl) {
+          applyReleaseData(cfg, parsed);
+          return;
+        }
+      }
+    } catch {
+      // Ignore storage errors
+    }
+
     try {
       const resp = await fetch('release.json', { cache: 'no-cache' });
       if (!resp.ok) return;
       const data = await resp.json();
       if (!data || !data.apkUrl) return;
 
-      if (data.apkUrl) {
-        cfg.apkUrl = String(data.apkUrl);
-        const derived = deriveReleaseFromUrl(cfg.apkUrl);
-        cfg._explicitVersion = Boolean(data.version);
-        cfg._explicitFilename = Boolean(data.apkFilename);
-        if (derived.version) cfg.version = derived.version;
-        if (derived.apkFilename) cfg.apkFilename = derived.apkFilename;
+      try {
+        localStorage.setItem(CACHE_KEY, JSON.stringify(data));
+        localStorage.setItem(CACHE_TIME_KEY, String(Date.now()));
+      } catch {
+        // Ignore quota errors
       }
-      if (data.version) cfg.version = String(data.version);
-      if (data.apkFilename) cfg.apkFilename = String(data.apkFilename);
-      if (data.apkSize) cfg.apkSize = String(data.apkSize);
-      if (typeof data.sha256 === 'string') cfg.sha256 = data.sha256;
-      if (data.releaseDate) cfg.releaseDate = String(data.releaseDate);
-
-      applyConfigValues();
-      window.refreshVidmoraI18n?.();
-      window.refreshVidmoraQR?.();
-      window.refreshVidmoraStepper?.();
+      applyReleaseData(cfg, data);
     } catch {
       // Keep config.js fallback silently if offline or file:// preview
     }
@@ -283,7 +311,7 @@
   /* ---------- Subtle Emerald Ambient Particle Canvas ---------- */
   function initParticles() {
     const canvas = document.getElementById('particle-canvas');
-    if (!canvas || prefersReducedMotion) return;
+    if (!canvas || prefersReducedMotion || window.innerWidth < 768) return;
 
     const ctx = canvas.getContext('2d');
     if (!ctx) return;

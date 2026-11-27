@@ -132,7 +132,7 @@
       descBn: 'এই পেজের Download APK বাটনে ট্যাপ করুন। আপনার ব্রাউজার সরাসরি আপনার ফোনের Downloads ফোল্ডারে {apkFilename} ({apkSize}) সেভ করবে।',
       pillEn: 'Downloading {apkFilename} • 100% Verified',
       pillBn: 'ডাউনলোড হচ্ছে {apkFilename} • ১০০% নিরাপদ',
-      img: 'assets/images/feature-downloader.png'
+      img: 'assets/images/feature-downloader.webp'
     },
     {
       step: '02',
@@ -142,7 +142,7 @@
       descBn: 'ডাউনলোড করা APK ফাইলে ট্যাপ করুন। Android পারমিশন চাইলে Settings-এ গিয়ে আপনার ব্রাউজার বা ফাইল ম্যানেজারের জন্য "Allow from this source" চালু করুন।',
       pillEn: 'Settings › Security › Allow from this source ✓',
       pillBn: 'Settings › Security › এই উৎস থেকে অনুমতি দিন ✓',
-      img: 'assets/images/feature-player.png'
+      img: 'assets/images/feature-player.webp'
     },
     {
       step: '03',
@@ -152,7 +152,7 @@
       descBn: 'Install-এ ট্যাপ করে Vidmora ওপেন করুন। প্রথম ওয়েলকাম স্ক্রিনে মাত্র ১০ সেকেন্ডের সেটআপটি সম্পন্ন করলেই 4K ভিডিও ও হাই-কোয়ালিটি অডিও ডাউনলোড চালু হয়ে যাবে।',
       pillEn: 'Ready to Stream & Save Offline • Zero Ads',
       pillBn: 'অফলাইন সেভ ও স্ট্রিমিংয়ের জন্য প্রস্তুত • অ্যাড-ফ্রি',
-      img: 'assets/images/feature-engine.png'
+      img: 'assets/images/feature-engine.webp'
     }
   ];
 
@@ -312,37 +312,37 @@
   /* ---------- 5. Real Screenshot Catalog, Duo Toggle, App Tour & Lightbox ---------- */
   const SCREENSHOT_CATALOG = [
     {
-      src: 'assets/screenshots/search-results.jpg',
+      src: 'assets/screenshots/search-results.webp',
       alt: 'Vidmora Smart Search & Filters Screen',
       titleEn: 'Smart Search & Filters — All, Videos, Shorts & Channels',
       titleBn: 'স্মার্ট সার্চ ও ফিল্টার — অল, ভিডিও, শর্টস ও চ্যানেল'
     },
     {
-      src: 'assets/screenshots/video-player.jpg',
+      src: 'assets/screenshots/video-player.webp',
       alt: 'Vidmora HD Video Player Screen',
       titleEn: 'Cinema Video Player — Up Next, Watch Later & Local Follow',
       titleBn: 'সিনেমা ভিডিও প্লেয়ার — আপ নেক্সট, ওয়াচ লেটার ও লোকাল ফলো'
     },
     {
-      src: 'assets/screenshots/download-sheet.jpg',
+      src: 'assets/screenshots/download-sheet.webp',
       alt: 'Vidmora Download Bottom Sheet Screen',
       titleEn: 'All Sizes & Formats — Fast Audio, 360p, 1080p & 4K',
       titleBn: 'সব সাইজ ও ফরম্যাট — ফাস্ট অডিও, 360p, 1080p ও 4K'
     },
     {
-      src: 'assets/screenshots/downloading.jpg',
+      src: 'assets/screenshots/downloading.webp',
       alt: 'Vidmora Live Downloading Screen',
       titleEn: 'Live High-Speed Downloader — Real-Time Speed & Pause Controls',
       titleBn: 'লাইভ হাই-স্পিড ডাউনলোডার — রিয়েল-টাইম স্পিড ও পজ কন্ট্রোল'
     },
     {
-      src: 'assets/screenshots/downloads-complete.jpg',
+      src: 'assets/screenshots/downloads-complete.webp',
       alt: 'Vidmora Completed Offline Library Screen',
       titleEn: 'Organized Offline Library — Videos & Music Saved on Device',
       titleBn: 'গোছানো অফলাইন লাইব্রেরি — ফোনে সেভ করা ভিডিও ও মিউজিক'
     },
     {
-      src: 'assets/screenshots/music-player.jpg',
+      src: 'assets/screenshots/music-player.webp',
       alt: 'Vidmora Offline Music Player Screen',
       titleEn: 'Offline Music Player — Equalizer, Playback Speed & Sleep Timer',
       titleBn: 'অফলাইন মিউজিক প্লেয়ার — ইকুয়ালাইজার, স্পিড ও স্লিপ টাইমার'
