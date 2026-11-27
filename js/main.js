@@ -117,7 +117,7 @@
 
   /* ---------- Theme Toggle (Dark OLED Default / Light Mode) ---------- */
   function initTheme() {
-    const saved = localStorage.getItem(THEME_KEY) || 'light';
+    const saved = localStorage.getItem(THEME_KEY) || 'dark';
     setTheme(saved, false);
 
     document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
