@@ -70,7 +70,8 @@
       'sites.eyebrow': 'Multi-Platform Link Support',
       'sites.title': 'Download Video & Music from More Sites',
       'sites.sub': 'Paste or share any public media link directly into Vidmora — save HD videos, Shorts, Reels, and crystal-clear audio from top platforms.',
-      'sites.more': '1000+ Sites',
+      'sites.more': '1500+',
+      'sites.moreLabel': 'More Sites',
       'sites.note': 'Just copy or share any video/audio link to Vidmora — smart link detection automatically prepares quality & download options.',
 
       /* Capabilities Grid */
@@ -355,7 +356,8 @@
       'sites.eyebrow': 'মাল্টি-প্ল্যাটফর্ম লিংক সাপোর্ট',
       'sites.title': 'আরও অনেক সাইট থেকে ভিডিও ও মিউজিক ডাউনলোড করুন',
       'sites.sub': 'যেকোনো পাবলিক মিডিয়া লিংক কপি বা শেয়ার করে সরাসরি Vidmora-তে দিন — জনপ্রিয় সব প্ল্যাটফর্ম থেকে HD ভিডিও, শর্টস, রিলস ও অডিও সেভ করুন।',
-      'sites.more': '১০০০+ সাইট',
+      'sites.more': '১৫০০+',
+      'sites.moreLabel': 'আরও সাইট',
       'sites.note': 'ভিডিও বা অডিওর লিংক কপি করে পেস্ট বা শেয়ার করলেই Vidmora স্বয়ংক্রিয়ভাবে কোয়ালিটি ও ডাউনলোড অপশন তৈরি করে।',
 
       /* Capabilities Grid */

@@ -2576,24 +2576,47 @@
 }
 
 
-/* ── 1000+ Sites card overrides ───────────────────────── */
+/* ── 1500+ Sites card (borderless, clean alignment) ─────── */
 .site-card--more {
-  background: var(--accent, #00a86b);
-  border-color: var(--accent, #00a86b);
+  background: transparent;
+  border: none;
 }
 
 .site-more-count {
-  font-size: 2rem;
+  min-width: 58px;
+  height: 58px;
+  padding-inline: 0.75rem;
+  border-radius: 16px;
+  border: none;
+  background: linear-gradient(135deg, rgba(50, 215, 91, 0.16), rgba(25, 110, 52, 0.12));
+  display: inline-grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
   font-weight: 800;
   line-height: 1;
-  color: #ffffff;
-  letter-spacing: -0.5px;
-  margin-bottom: 2px;
+  color: var(--accent);
+  letter-spacing: -0.02em;
+  transition: transform 260ms var(--ease-spring), background 220ms ease;
+}
+
+.site-card--more:hover .site-more-count {
+  transform: scale(1.08);
+  background: linear-gradient(135deg, rgba(50, 215, 91, 0.24), rgba(25, 110, 52, 0.18));
 }
 
 .site-card--more .site-name {
-  color: rgba(255, 255, 255, 0.9);
-  font-weight: 700;
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+@media (max-width: 440px) {
+  .site-more-count {
+    min-width: 50px;
+    height: 50px;
+    border-radius: 14px;
+    font-size: 1rem;
+  }
 }
 
 
