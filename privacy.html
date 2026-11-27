@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy &amp; Terms — Vidmora Official Android App</title>
-  <meta name="description" content="Vidmora Privacy Policy &amp; Terms: Zero accounts, zero analytics, zero ad trackers. All user preferences and history stay 100% local on your Android device." />
+  <title>Privacy Policy — Vidmora Official Android App</title>
+  <meta name="description" content="Vidmora Privacy Policy: Zero accounts, zero analytics, zero ad trackers. All user preferences and history stay 100% local on your Android device." />
   <link rel="icon" type="image/png" href="assets/images/vidmora-logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,6 +14,196 @@
   <link rel="stylesheet" href="css/layout.css" />
   <link rel="stylesheet" href="css/components.css" />
   <link rel="stylesheet" href="css/animations.css" />
+  <style>
+    /* ---- Legal Page Specific Styles ---- */
+    .legal-hero {
+      padding: calc(var(--nav-height) + 3.5rem) 0 2.5rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .legal-hero .legal-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-pill);
+      padding: 0.28rem 0.85rem;
+      margin-bottom: 1.2rem;
+    }
+    .legal-hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      font-weight: 800;
+      color: var(--text-primary);
+      margin: 0 0 0.6rem;
+      line-height: 1.18;
+    }
+    .legal-hero .legal-updated {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+    .legal-body {
+      padding: 3rem 0 5rem;
+    }
+    .legal-layout {
+      display: grid;
+      grid-template-columns: 220px 1fr;
+      gap: 3rem;
+      align-items: start;
+    }
+    @media (max-width: 860px) {
+      .legal-layout { grid-template-columns: 1fr; }
+      .legal-toc { display: none; }
+    }
+    /* Sticky Table of Contents */
+    .legal-toc {
+      position: sticky;
+      top: calc(var(--nav-height) + 1.5rem);
+    }
+    .legal-toc h3 {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 0.85rem;
+    }
+    .legal-toc ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.1rem;
+    }
+    .legal-toc ul li a {
+      display: block;
+      padding: 0.42rem 0.75rem;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      text-decoration: none;
+      border-left: 2px solid transparent;
+      border-radius: 0 var(--radius-xs) var(--radius-xs) 0;
+      transition: color var(--duration-fast) var(--ease-smooth),
+                  border-color var(--duration-fast) var(--ease-smooth),
+                  background var(--duration-fast) var(--ease-smooth);
+    }
+    .legal-toc ul li a:hover {
+      color: var(--accent);
+      border-left-color: var(--accent);
+      background: var(--accent-soft);
+    }
+    /* Legal Content */
+    .legal-content {
+      display: flex;
+      flex-direction: column;
+      gap: 2.5rem;
+    }
+    .legal-section {
+      border-bottom: 1px solid var(--border-subtle);
+      padding-bottom: 2.5rem;
+    }
+    .legal-section:last-child {
+      border-bottom: none;
+    }
+    .legal-section h2 {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 0 0 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+    .legal-section h2 .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      min-width: 28px;
+      background: var(--accent-soft);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-xs);
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .legal-section p {
+      font-size: 0.95rem;
+      line-height: 1.75;
+      color: var(--text-secondary);
+      margin: 0 0 0.9rem;
+    }
+    .legal-section p:last-child { margin-bottom: 0; }
+    .legal-section ul {
+      padding-left: 1.25rem;
+      margin: 0.5rem 0 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .legal-section ul li {
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: var(--text-secondary);
+    }
+    .legal-section ul li strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+    /* Contact CTA */
+    .legal-cta {
+      margin-top: 4rem;
+      padding: 2.5rem;
+      background: var(--bg-surface-2);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      text-align: center;
+    }
+    .legal-cta h3 {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin: 0 0 0.5rem;
+    }
+    .legal-cta p {
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+      margin: 0 0 1.4rem;
+    }
+    /* Page Tab Switch */
+    .legal-tabs {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .legal-tab-btn {
+      padding: 0.5rem 1.25rem;
+      border-radius: var(--radius-pill);
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border-subtle);
+      background: transparent;
+      color: var(--text-secondary);
+      transition: all var(--duration-fast) var(--ease-smooth);
+    }
+    .legal-tab-btn.is-active,
+    .legal-tab-btn:hover {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+  </style>
 </head>
 <body>
   <div class="scroll-progress" aria-hidden="true"></div>
@@ -23,6 +213,7 @@
   </div>
   <canvas id="particle-canvas" aria-hidden="true"></canvas>
 
+  <!-- Navigation -->
   <header class="navbar">
     <div class="container nav-inner">
       <a href="index.html" class="brand-link" aria-label="Vidmora Home">
@@ -51,13 +242,15 @@
     </div>
   </header>
 
+  <!-- Mobile Drawer -->
   <div class="mobile-drawer" data-mobile-drawer>
     <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
     <a href="features.html" class="nav-link" data-i18n="nav.features">Features</a>
     <a href="download.html" class="nav-link" data-i18n="nav.download">Download APK</a>
     <a href="faq.html" class="nav-link" data-i18n="nav.faq">FAQ</a>
     <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
-    <a href="privacy.html" class="nav-link is-active" data-i18n="nav.privacy">Privacy</a>
+    <a href="privacy.html" class="nav-link is-active">Privacy Policy</a>
+    <a href="terms.html" class="nav-link">Terms of Service</a>
     <div class="mobile-drawer-controls">
       <a href="download.html" class="btn btn--primary btn-shimmer" data-apk-download>
         <span data-i18n="home.btnDownload">Download Vidmora APK</span> (<span data-config="size">64.3 MB</span>)
@@ -66,40 +259,140 @@
   </div>
 
   <main>
-    <section class="page-hero">
-      <div class="container reveal">
-        <span class="eyebrow-badge" data-i18n="priv.heroEyebrow">Privacy &amp; Terms</span>
-        <h1 class="hero-title" data-i18n-html="priv.heroTitle">Your Data Stays <span class="gradient-text">On Your Device</span></h1>
-        <p class="section-subtitle" style="max-width:640px; margin-inline:auto;" data-i18n="priv.heroDesc">
-          We designed Vidmora from day one so we never collect, sell, or even see your viewing habits.
-        </p>
+    <!-- Hero -->
+    <section class="legal-hero">
+      <div class="container">
+        <div class="legal-tabs">
+          <a href="privacy.html" class="legal-tab-btn is-active">Privacy Policy</a>
+          <a href="terms.html" class="legal-tab-btn">Terms of Service</a>
+        </div>
+        <span class="legal-eyebrow">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          Legal &amp; Privacy
+        </span>
+        <h1>Privacy Policy</h1>
+        <p class="legal-updated">Last updated: 2026-07-29</p>
       </div>
     </section>
 
-    <section class="section section--tight">
+    <!-- Body -->
+    <section class="legal-body">
       <div class="container">
-        <div class="glass-card prose-card reveal">
-          <div class="prose-block">
-            <h2 data-i18n="priv.s1.t">1. No Account &amp; No Tracking Policy</h2>
-            <p data-i18n="priv.s1.p">Vidmora does not require registration or login details. The app contains no ad networks, no trackers, and collects zero personal usage data.</p>
-          </div>
-          <div class="prose-block">
-            <h2 data-i18n="priv.s2.t">2. Everything Stays on Your Phone</h2>
-            <p data-i18n="priv.s2.p">All your settings, Watch Later items, liked videos, followed channels, playlists, watch history, and search history are stored only on your Android phone. You can pause or clear your history anytime from Settings.</p>
-          </div>
-          <div class="prose-block">
-            <h2 data-i18n="priv.s3.t">3. Website Privacy</h2>
-            <p data-i18n="priv.s3.p">This official website only uses your browser memory to remember your chosen theme (Dark/Light) and language preference (English/Bangla). No tracking cookies are used.</p>
-          </div>
-          <div class="prose-block">
-            <h2 data-i18n="priv.s4.t">4. Terms of Use &amp; Responsibility</h2>
-            <p data-i18n="priv.s4.p">Vidmora is provided for personal, non-commercial media viewing and offline convenience. Users are responsible for respecting content creators’ copyrights and applicable local laws when saving media offline.</p>
-          </div>
-        </div>
+        <div class="legal-layout">
+
+          <!-- Sticky TOC -->
+          <aside class="legal-toc" aria-label="Table of contents">
+            <h3>Contents</h3>
+            <ul>
+              <li><a href="#introduction">1. Introduction</a></li>
+              <li><a href="#our-principles">2. Our Principles</a></li>
+              <li><a href="#what-we-collect">3. What We Collect</a></li>
+              <li><a href="#data-storage">4. Data Storage</a></li>
+              <li><a href="#information-sharing">5. Information Sharing</a></li>
+              <li><a href="#third-party">6. Third-Party Services</a></li>
+              <li><a href="#your-rights">7. Your Rights</a></li>
+              <li><a href="#changes">8. Policy Changes</a></li>
+              <li><a href="#contact">9. Contact</a></li>
+            </ul>
+          </aside>
+
+          <!-- Content -->
+          <div class="legal-content">
+
+            <div class="legal-section" id="introduction">
+              <h2><span class="section-num">1</span> Introduction</h2>
+              <p>By using Vidmora ("the App" or "our Services"), you agree to this Privacy Policy. Please read it carefully. This Privacy Policy is designed to help you understand what information we handle, how we handle it, and how you can control your personal data.</p>
+              <p>Vidmora is built with a "privacy-first" approach. We believe your data belongs to you alone. That is why the app works entirely without requiring a login, account, or any cloud synchronization.</p>
+            </div>
+
+            <div class="legal-section" id="our-principles">
+              <h2><span class="section-num">2</span> Our Principles</h2>
+              <p>All activities related to data are conducted in good faith and are subject to the following principles:</p>
+              <ul>
+                <li><strong>Purpose:</strong> Processing is done for a legitimate, specific purpose only — to deliver core app functionality locally on your device.</li>
+                <li><strong>Suitability:</strong> Any handling of data is compatible with the purposes made clear to users at the point of collection.</li>
+                <li><strong>Necessity:</strong> We limit any processing to the minimum necessary to deliver the requested feature.</li>
+                <li><strong>Free Access:</strong> You may review, modify, or delete any locally stored data at any time from within the app settings.</li>
+                <li><strong>Quality:</strong> We ensure the accuracy and relevance of data used to personalize your in-app experience.</li>
+                <li><strong>Transparency:</strong> We provide clear, accessible information about what happens within the app and do not rely on hidden processes.</li>
+                <li><strong>Security:</strong> We use technical measures to protect locally stored preferences from unauthorized access.</li>
+                <li><strong>Non-discrimination:</strong> We do not use any data for purposes that are discriminatory, unlawful, or abusive.</li>
+                <li><strong>Accountability:</strong> We take responsibility for our data handling practices and are open to feedback or concerns.</li>
+              </ul>
+            </div>
+
+            <div class="legal-section" id="what-we-collect">
+              <h2><span class="section-num">3</span> What Vidmora Collects</h2>
+              <p>Vidmora collects the absolute minimum to function. All information falls into two categories:</p>
+              <ul>
+                <li><strong>Device-local preferences:</strong> Your chosen app theme (Light/Dark), language setting, personalization topics, and playback preferences. These are stored only on your Android device and never transmitted anywhere.</li>
+                <li><strong>Aggregated usage data:</strong> To improve service quality, we may process anonymized, non-identifiable interaction patterns (such as general feature usage frequency) entirely on-device. This data is never linked to you personally and never leaves your phone.</li>
+              </ul>
+              <p>We do <strong>not</strong> collect your name, email address, phone number, IP address, location, payment information, or any other personally identifiable information.</p>
+            </div>
+
+            <div class="legal-section" id="data-storage">
+              <h2><span class="section-num">4</span> Data Storage &amp; Security</h2>
+              <p>All app data — including watch history, liked videos, followed channels, playlists, download records, and search history — is stored exclusively in your device's local storage using Android's standard secure data APIs.</p>
+              <p>No app data is synced to any external server. If you uninstall Vidmora, all associated local data is permanently removed from your device.</p>
+              <p>This website uses your browser's local storage solely to remember your chosen display theme (Light/Dark) and language preference (English/Bangla). No third-party tracking cookies are set.</p>
+            </div>
+
+            <div class="legal-section" id="information-sharing">
+              <h2><span class="section-num">5</span> Information Sharing</h2>
+              <p>Vidmora does not sell, rent, trade, or otherwise transfer any user data to outside parties. We do not employ advertising SDKs, analytics platforms, or marketing tools that would transmit usage data to third parties.</p>
+              <p>We may share information only if required by applicable law, court order, or governmental regulation — and only to the minimum extent strictly required.</p>
+            </div>
+
+            <div class="legal-section" id="third-party">
+              <h2><span class="section-num">6</span> Third-Party Services</h2>
+              <p>Vidmora displays video content hosted on third-party platforms (such as YouTube). When you stream or browse content, you are subject to those platforms' own privacy policies and terms. Vidmora has no control over third-party platforms and does not share your personal data with them.</p>
+              <p>This Privacy Policy applies exclusively to Vidmora — the app and its official website. It does not apply to other companies or websites linked from within the app.</p>
+            </div>
+
+            <div class="legal-section" id="your-rights">
+              <h2><span class="section-num">7</span> Your Rights &amp; Controls</h2>
+              <p>Because all data is stored locally on your device, you have full control at all times:</p>
+              <ul>
+                <li><strong>View &amp; Edit:</strong> Access your watch history, liked videos, and preferences directly in the app's Settings.</li>
+                <li><strong>Pause or Clear History:</strong> Pause history recording or clear all history at any time from app Settings → Privacy.</li>
+                <li><strong>Full Deletion:</strong> Uninstalling the app permanently removes all Vidmora data from your device.</li>
+              </ul>
+            </div>
+
+            <div class="legal-section" id="changes">
+              <h2><span class="section-num">8</span> Policy Changes</h2>
+              <p>We may update this Privacy Policy from time to time to reflect improvements in the app or changes in applicable law. When we do, we will revise the "Last updated" date at the top of this page. We encourage you to review this policy periodically.</p>
+              <p>Continued use of Vidmora after any changes constitutes your acceptance of the updated Privacy Policy.</p>
+            </div>
+
+            <div class="legal-section" id="contact">
+              <h2><span class="section-num">9</span> Contact Us</h2>
+              <p>If you have any questions, concerns, or requests regarding this Privacy Policy, please reach out:</p>
+              <ul>
+                <li><strong>Developer:</strong> Orgo Talukder</li>
+                <li><strong>GitHub:</strong> <a href="https://github.com/orgo-talukder/Vidmora-app" style="color:var(--accent);" target="_blank" rel="noopener noreferrer">github.com/orgo-talukder/Vidmora-app</a></li>
+                <li><strong>Issues:</strong> <a href="https://github.com/orgo-talukder/Vidmora-app/issues" style="color:var(--accent);" target="_blank" rel="noopener noreferrer">Submit a GitHub Issue</a></li>
+              </ul>
+            </div>
+
+            <!-- CTA -->
+            <div class="legal-cta">
+              <h3>Questions About Privacy?</h3>
+              <p>If you have any questions about this Privacy Policy, please contact us via GitHub.</p>
+              <a href="https://github.com/orgo-talukder/Vidmora-app/issues" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn-shimmer">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                Contact Us on GitHub
+              </a>
+            </div>
+
+          </div><!-- /legal-content -->
+        </div><!-- /legal-layout -->
       </div>
     </section>
   </main>
 
+  <!-- Footer -->
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
@@ -112,7 +405,7 @@
         </div>
         <div class="footer-col"><h4 data-i18n="footer.col1">Explore</h4><ul class="footer-links"><li><a href="index.html" data-i18n="nav.home">Home</a></li><li><a href="features.html" data-i18n="nav.features">Features</a></li><li><a href="download.html" data-i18n="nav.download">Download APK</a></li></ul></div>
         <div class="footer-col"><h4 data-i18n="footer.col2">Support</h4><ul class="footer-links"><li><a href="faq.html" data-i18n="nav.faq">FAQ</a></li><li><a href="download.html#install-guide" data-i18n="install.eyebrow">3-Step Quick Setup</a></li><li><a href="about.html#contact" data-i18n="about.contactTitle">Get in Touch</a></li></ul></div>
-        <div class="footer-col"><h4 data-i18n="footer.col3">Legal &amp; Trust</h4><ul class="footer-links"><li><a href="about.html" data-i18n="nav.about">About</a></li><li><a href="privacy.html" data-i18n="nav.privacy">Privacy</a></li></ul></div>
+        <div class="footer-col"><h4 data-i18n="footer.col3">Legal &amp; Trust</h4><ul class="footer-links"><li><a href="about.html" data-i18n="nav.about">About</a></li><li><a href="privacy.html" style="color:var(--accent);">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul></div>
       </div>
       <div class="footer-bottom">
         <span data-i18n="footer.rights">© 2026 Vidmora. All rights reserved.</span>
