@@ -6,9 +6,24 @@
   const THEME_KEY = 'vidmora_theme';
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+  function deriveReleaseFromUrl(url) {
+    if (!url) return {};
+    const cleanUrl = String(url).split('?')[0].split('#')[0];
+    const filenameMatch = cleanUrl.match(/\/([^/]+\.apk)$/i);
+    const apkFilename = filenameMatch ? filenameMatch[1] : '';
+    const tagMatch = cleanUrl.match(/\/releases\/download\/v?([^/]+)\//i);
+    const fileVerMatch = apkFilename.match(/[_-]v?(\d+(?:\.\d+)*)\.apk$/i);
+    const version = (tagMatch && tagMatch[1]) || (fileVerMatch && fileVerMatch[1]) || '';
+    return { apkFilename, version };
+  }
+
   function applyConfigValues() {
     const cfg = window.VIDMORA_CONFIG;
     if (!cfg) return;
+
+    const derived = deriveReleaseFromUrl(cfg.apkUrl);
+    if (derived.apkFilename && !cfg._explicitFilename) cfg.apkFilename = derived.apkFilename;
+    if (derived.version && !cfg._explicitVersion) cfg.version = derived.version;
 
     document.querySelectorAll('[data-config="version"]').forEach((el) => {
       el.textContent = `v${cfg.version}`;
@@ -49,10 +64,17 @@
       const data = await resp.json();
       if (!data || !data.apkUrl) return;
 
+      if (data.apkUrl) {
+        cfg.apkUrl = String(data.apkUrl);
+        const derived = deriveReleaseFromUrl(cfg.apkUrl);
+        cfg._explicitVersion = Boolean(data.version);
+        cfg._explicitFilename = Boolean(data.apkFilename);
+        if (derived.version) cfg.version = derived.version;
+        if (derived.apkFilename) cfg.apkFilename = derived.apkFilename;
+      }
       if (data.version) cfg.version = String(data.version);
       if (data.apkFilename) cfg.apkFilename = String(data.apkFilename);
       if (data.apkSize) cfg.apkSize = String(data.apkSize);
-      if (data.apkUrl) cfg.apkUrl = String(data.apkUrl);
       if (typeof data.sha256 === 'string') cfg.sha256 = data.sha256;
       if (data.releaseDate) cfg.releaseDate = String(data.releaseDate);
 

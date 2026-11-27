@@ -1,11 +1,7 @@
 name: Sync Latest Vidmora APK Release
 
 on:
-  schedule:
-    - cron: '*/5 * * * *'
   workflow_dispatch:
-  repository_dispatch:
-    types: [vidmora-release]
 
 permissions:
   contents: write
