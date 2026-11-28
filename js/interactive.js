@@ -298,7 +298,7 @@
     });
 
     copyUrlBtn?.addEventListener('click', async () => {
-      const fullUrl = new URL(window.VIDMORA_CONFIG?.apkUrl || 'download.html', window.location.href).href;
+      const fullUrl = new URL(window.VIDMORA_CONFIG?.apkUrl || '/download', window.location.href).href;
       try {
         await navigator.clipboard.writeText(fullUrl);
         const lang = document.documentElement.lang || 'en';

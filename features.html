@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
   <!-- Theme flash prevention: apply saved theme before first paint -->
@@ -17,9 +17,9 @@
   <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" /></noscript>
-  <link rel="prefetch" href="index.html" />
-  <link rel="prefetch" href="download.html" />
-  <link rel="prefetch" href="features.html" />
+  <link rel="prefetch" href="/home" />
+  <link rel="prefetch" href="/download" />
+  <link rel="prefetch" href="/features" />
   <link rel="stylesheet" href="css/tokens.css" />
   <link rel="stylesheet" href="css/layout.css" />
   <link rel="stylesheet" href="css/components.css" />
@@ -35,16 +35,16 @@
 
   <header class="navbar">
     <div class="container nav-inner">
-      <a href="index.html" class="brand-link" aria-label="Vidmora Home">
+      <a href="/home" class="brand-link" aria-label="Vidmora Home">
         <span class="brand-icon-wrap"><img src="assets/images/vidmora_official_logo.webp" alt="Vidmora App Icon"  decoding="async" /></span>
         <span class="brand-name">Vidmora <span class="brand-dot" aria-hidden="true"></span></span>
       </a>
       <nav class="nav-links" aria-label="Main Navigation">
-        <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
-        <a href="features.html" class="nav-link is-active" data-i18n="nav.features">Features</a>
-        <a href="download.html" class="nav-link" data-i18n="nav.download">Download APK</a>
-        <a href="faq.html" class="nav-link" data-i18n="nav.faq">FAQ</a>
-        <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
+        <a href="/home" class="nav-link" data-i18n="nav.home">Home</a>
+        <a href="/features" class="nav-link is-active" data-i18n="nav.features">Features</a>
+        <a href="/download" class="nav-link" data-i18n="nav.download">Download APK</a>
+        <a href="/faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
+        <a href="/about" class="nav-link" data-i18n="nav.about">About</a>
       </nav>
       <div class="nav-actions">
         <div class="lang-toggle" role="group" aria-label="Language Switcher">
@@ -55,21 +55,21 @@
           <svg data-icon="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
           <svg data-icon="moon" style="display:none" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
         </button>
-        <a href="download.html" class="btn btn--primary btn--sm btn-shimmer magnetic-btn nav-cta-desktop" data-apk-download data-i18n="nav.cta">Download APK</a>
+        <a href="/download" class="btn btn--primary btn--sm btn-shimmer magnetic-btn nav-cta-desktop" data-apk-download data-i18n="nav.cta">Download APK</a>
         <button type="button" class="hamburger-btn" data-mobile-toggle aria-expanded="false" aria-label="Open Navigation Menu"><span></span><span></span><span></span></button>
       </div>
     </div>
   </header>
 
   <div class="mobile-drawer" data-mobile-drawer>
-    <a href="index.html" class="nav-link" data-i18n="nav.home">Home</a>
-    <a href="features.html" class="nav-link is-active" data-i18n="nav.features">Features</a>
-    <a href="download.html" class="nav-link" data-i18n="nav.download">Download APK</a>
-    <a href="faq.html" class="nav-link" data-i18n="nav.faq">FAQ</a>
-    <a href="about.html" class="nav-link" data-i18n="nav.about">About</a>
-    <a href="privacy.html" class="nav-link" data-i18n="nav.privacy">Privacy</a>
+    <a href="/home" class="nav-link" data-i18n="nav.home">Home</a>
+    <a href="/features" class="nav-link is-active" data-i18n="nav.features">Features</a>
+    <a href="/download" class="nav-link" data-i18n="nav.download">Download APK</a>
+    <a href="/faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
+    <a href="/about" class="nav-link" data-i18n="nav.about">About</a>
+    <a href="/privacy" class="nav-link" data-i18n="nav.privacy">Privacy</a>
     <div class="mobile-drawer-controls">
-      <a href="download.html" class="btn btn--primary btn-shimmer" data-apk-download>
+      <a href="/download" class="btn btn--primary btn-shimmer" data-apk-download>
         <span data-i18n="home.btnDownload">Download Vidmora APK</span> (<span data-config="size">64.4 MB</span>)
       </a>
     </div>
@@ -185,7 +185,7 @@
         <div class="cta-banner reveal-scale">
           <h2 data-i18n="cta.title">Ready for Ad-Free Streaming &amp; 4K Downloads?</h2>
           <p data-i18n="cta.desc">Join thousands of Android users enjoying fast, private, and limitless media with Vidmora v1.1.</p>
-          <a href="download.html" class="btn btn--primary btn--lg btn-shimmer magnetic-btn" data-apk-download>
+          <a href="/download" class="btn btn--primary btn--lg btn-shimmer magnetic-btn" data-apk-download>
             <span data-i18n="home.btnDownload">Download Vidmora APK</span> (<span data-config="size">64.4 MB</span>)
           </a>
         </div>
@@ -197,15 +197,15 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a href="index.html" class="brand-link" style="margin-bottom:0.85rem;">
+          <a href="/home" class="brand-link" style="margin-bottom:0.85rem;">
             <span class="brand-icon-wrap"><img src="assets/images/vidmora_official_logo.webp" alt="Vidmora"  decoding="async" /></span>
             <span>Vidmora</span>
           </a>
           <p style="color:var(--text-secondary); font-size:0.9rem; max-width:320px;" data-i18n="footer.tagline">Guest-first, ultra-fast Android video streaming, Shorts discovery &amp; offline media downloader — built with privacy at the core.</p>
         </div>
-        <div class="footer-col"><h4 data-i18n="footer.col1">Explore</h4><ul class="footer-links"><li><a href="index.html" data-i18n="nav.home">Home</a></li><li><a href="features.html" data-i18n="nav.features">Features</a></li><li><a href="download.html" data-i18n="nav.download">Download APK</a></li></ul></div>
-        <div class="footer-col"><h4 data-i18n="footer.col2">Support</h4><ul class="footer-links"><li><a href="faq.html" data-i18n="nav.faq">FAQ</a></li><li><a href="download.html#install-guide" data-i18n="install.eyebrow">3-Step Quick Setup</a></li><li><a href="about.html#contact" data-i18n="about.contactTitle">Get in Touch</a></li></ul></div>
-        <div class="footer-col"><h4 data-i18n="footer.col3">Legal &amp; Trust</h4><ul class="footer-links"><li><a href="about.html" data-i18n="nav.about">About</a></li><li><a href="privacy.html" data-i18n="nav.privacy">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li></ul></div>
+        <div class="footer-col"><h4 data-i18n="footer.col1">Explore</h4><ul class="footer-links"><li><a href="/home" data-i18n="nav.home">Home</a></li><li><a href="/features" data-i18n="nav.features">Features</a></li><li><a href="/download" data-i18n="nav.download">Download APK</a></li></ul></div>
+        <div class="footer-col"><h4 data-i18n="footer.col2">Support</h4><ul class="footer-links"><li><a href="/faq" data-i18n="nav.faq">FAQ</a></li><li><a href="/download#install-guide" data-i18n="install.eyebrow">3-Step Quick Setup</a></li><li><a href="/about#contact" data-i18n="about.contactTitle">Get in Touch</a></li></ul></div>
+        <div class="footer-col"><h4 data-i18n="footer.col3">Legal &amp; Trust</h4><ul class="footer-links"><li><a href="/about" data-i18n="nav.about">About</a></li><li><a href="/privacy" data-i18n="nav.privacy">Privacy Policy</a></li><li><a href="/terms">Terms of Service</a></li></ul></div>
       </div>
       <div class="footer-bottom">
         <span data-i18n="footer.rights">© 2026 Vidmora. All rights reserved.</span>

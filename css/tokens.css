@@ -66,38 +66,38 @@
 }
 
 [data-theme="light"] {
-  --bg-base: #f2f8f4;
+  --bg-base: #f5faf6;
   --bg-surface: #ffffff;
-  --bg-surface-2: #e7f2ea;
-  --bg-elevated: rgba(255, 255, 255, 0.86);
+  --bg-surface-2: #e9f4ec;
+  --bg-elevated: rgba(255, 255, 255, 0.90);
   --bg-elevated-solid: #ffffff;
-  --bg-glass: rgba(255, 255, 255, 0.8);
+  --bg-glass: rgba(255, 255, 255, 0.84);
   --bg-glass-strong: rgba(255, 255, 255, 0.94);
 
-  --text-primary: #0b1b10;
-  --text-secondary: #415948;
-  --text-muted: #6d8474;
+  --text-primary: #0b1c11;
+  --text-secondary: #3b5444;
+  --text-muted: #5f7868;
   --text-on-accent: #ffffff;
 
-  --accent: #196e34;
+  --accent: #187a38;
   --accent-bright: #22a84a;
   --accent-deep: #0f4d24;
-  --accent-teal: #1a7a71;
-  --accent-soft: rgba(25, 110, 52, 0.09);
-  --accent-soft-hover: rgba(25, 110, 52, 0.15);
-  --accent-glow: rgba(25, 110, 52, 0.00);
-  --accent-gradient: linear-gradient(135deg, #0f4d24 0%, #196e34 100%);
-  --heading-gradient: linear-gradient(135deg, #0b1b10 20%, #196e34 100%);
+  --accent-teal: #157a71;
+  --accent-soft: rgba(24, 122, 56, 0.08);
+  --accent-soft-hover: rgba(24, 122, 56, 0.14);
+  --accent-glow: rgba(24, 122, 56, 0.16);
+  --accent-gradient: linear-gradient(135deg, #0f5226 0%, #1d8a42 100%);
+  --heading-gradient: linear-gradient(135deg, #0b1c11 18%, #187a38 100%);
 
-  --border-subtle: rgba(0, 0, 0, 0.08);
-  --border-neutral: rgba(0, 0, 0, 0.06);
-  --border-strong: rgba(25, 110, 52, 0.30);
+  --border-subtle: rgba(11, 28, 17, 0.08);
+  --border-neutral: rgba(11, 28, 17, 0.06);
+  --border-strong: rgba(24, 122, 56, 0.28);
 
-  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.07);
-  --shadow-glow: none;
-  --grid-dot: rgba(0, 0, 0, 0.05);
-  --hero-aurora-1: rgba(25, 110, 52, 0.05);
-  --hero-aurora-2: rgba(26, 122, 113, 0.04);
+  --shadow-card: 0 10px 30px -6px rgba(11, 35, 20, 0.08), 0 2px 8px -2px rgba(11, 35, 20, 0.04);
+  --shadow-glow: 0 14px 36px -8px rgba(24, 122, 56, 0.22);
+  --grid-dot: rgba(15, 77, 36, 0.065);
+  --hero-aurora-1: rgba(34, 168, 74, 0.11);
+  --hero-aurora-2: rgba(21, 122, 113, 0.09);
 }
 
 html[lang="bn"] {

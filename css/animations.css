@@ -44,6 +44,37 @@
   animation: auroraDrift2 30s ease-in-out infinite;
 }
 
+[data-theme="light"] .aurora-orb {
+  opacity: 0.65;
+}
+
+/* Primary CTA Shimmer Sweep */
+@keyframes btnShimmerSweep {
+  0%   { transform: translateX(-140%) skewX(-20deg); }
+  100% { transform: translateX(240%) skewX(-20deg); }
+}
+
+.btn-shimmer::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 45%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.28),
+    transparent
+  );
+  transform: translateX(-140%) skewX(-20deg);
+  pointer-events: none;
+}
+
+.btn-shimmer:hover::after {
+  animation: btnShimmerSweep 750ms var(--ease-smooth) forwards;
+}
+
 /* Live Status Dot — simple, no glow */
 @keyframes pulseRing {
   0%   { opacity: 1; }
