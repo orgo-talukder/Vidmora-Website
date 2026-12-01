@@ -2876,3 +2876,288 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* ==========================================================================
+   Mobile-Only Professional Layout & Visual Polish (<= 767px)
+   Desktop & tablet (>= 768px) remain completely unchanged.
+   ========================================================================== */
+@media (max-width: 767px) {
+  .container {
+    padding-inline: 1rem;
+  }
+
+  .section {
+    padding-block: 3rem;
+  }
+
+  .section--tight {
+    padding-block: 2.2rem;
+  }
+
+  .section-header {
+    margin-bottom: 1.75rem;
+  }
+
+  .section-title {
+    font-size: clamp(1.5rem, 6.2vw, 1.95rem);
+    line-height: 1.18;
+    margin-top: 0.65rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .section-subtitle {
+    font-size: 0.93rem;
+    line-height: 1.58;
+  }
+
+  /* Mobile Drawer Polish */
+  .mobile-drawer {
+    padding: 1.15rem 1rem 1.5rem;
+    gap: 0.55rem;
+    overflow-y: auto;
+  }
+
+  .mobile-drawer .nav-link {
+    padding: 0.8rem 1rem;
+    font-size: 0.98rem;
+  }
+
+  /* Hero Section Mobile Rhythm */
+  .hero {
+    padding-top: calc(var(--nav-height) + 1.4rem);
+    padding-bottom: 2.4rem;
+  }
+
+  .page-hero {
+    padding-top: calc(var(--nav-height) + 1.6rem);
+    padding-bottom: 1.65rem;
+  }
+
+  .hero-grid {
+    gap: 1.85rem;
+  }
+
+  .hero-title {
+    font-size: clamp(1.85rem, 7.5vw, 2.35rem);
+    line-height: 1.14;
+  }
+
+  .hero-description {
+    font-size: 0.95rem;
+    line-height: 1.58;
+  }
+
+  .hero-type-pills {
+    gap: 0.45rem;
+  }
+
+  .hero-type-pill {
+    padding: 0.34rem 0.7rem;
+    font-size: 0.78rem;
+  }
+
+  .hero-meta-strip {
+    gap: 0.45rem 0.85rem;
+    font-size: 0.78rem;
+  }
+
+  /* Duo Showcase Cards */
+  .duo-showcase-grid {
+    gap: 1.15rem;
+  }
+
+  .duo-showcase-card {
+    padding: 1.35rem 1.05rem 0;
+    border-radius: 20px;
+  }
+
+  .duo-showcase-title {
+    font-size: 1.25rem;
+  }
+
+  .duo-showcase-desc {
+    font-size: 0.88rem;
+    margin-bottom: 0.9rem;
+  }
+
+  .duo-mode-switch {
+    margin-bottom: 1rem;
+  }
+
+  .duo-phone-wrap {
+    width: min(232px, 72%);
+  }
+
+  /* Interactive App Tour */
+  .tour-shell {
+    padding: 1.15rem;
+    gap: 1.2rem;
+    border-radius: 20px;
+  }
+
+  .tour-phone-frame {
+    width: min(232px, 68vw);
+  }
+
+  .tour-list {
+    gap: 0.5rem;
+  }
+
+  .tour-item {
+    padding: 0.75rem 0.9rem;
+    gap: 0.75rem;
+    border-radius: 14px;
+  }
+
+  .tour-num {
+    width: 26px;
+    height: 26px;
+    font-size: 0.72rem;
+  }
+
+  .tour-item-title {
+    font-size: 0.9rem;
+  }
+
+  .tour-item-desc {
+    font-size: 0.8rem;
+    line-height: 1.42;
+  }
+
+  /* 4-Stat Grid as Compact 2x2 on Mobile */
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .stat-card {
+    padding: 1.15rem 0.8rem;
+    border-radius: 16px;
+  }
+
+  .stat-value {
+    font-size: 1.85rem;
+    margin-bottom: 0.25rem;
+  }
+
+  .stat-label {
+    font-size: 0.8rem;
+    line-height: 1.35;
+  }
+
+  /* Supported Sites & Capabilities */
+  .sites-grid {
+    gap: 0.65rem;
+  }
+
+  .site-card {
+    padding: 0.9rem 0.5rem;
+    border-radius: 16px;
+  }
+
+  .site-name {
+    font-size: 0.78rem;
+  }
+
+  /* Simulator & Cards */
+  .simulator-shell {
+    padding: 1.15rem;
+    gap: 1.2rem;
+    border-radius: 20px;
+  }
+
+  .sim-preview-card {
+    padding: 1.1rem;
+    border-radius: 16px;
+  }
+
+  .sim-specs {
+    gap: 0.5rem;
+    margin-block: 0.9rem;
+    padding-block: 0.75rem;
+  }
+
+  .sim-spec-item strong {
+    font-size: 0.85rem;
+  }
+
+  .glass-card,
+  .download-hero-card {
+    border-radius: 18px;
+  }
+
+  /* FAQ Contrast Band */
+  .faq-contrast-band {
+    padding-block: 3rem;
+  }
+
+  .faq-contrast-grid {
+    gap: 0.75rem;
+  }
+
+  .faq-question {
+    padding: 0.95rem 1rem;
+    font-size: 0.92rem;
+  }
+
+  .faq-answer-inner {
+    padding: 0 1rem 0.95rem;
+    font-size: 0.86rem;
+  }
+
+  /* About / Final Showcase Band */
+  .about-showcase-band {
+    padding-block: 3.1rem;
+  }
+
+  .about-showcase-logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 16px;
+    margin-bottom: 1rem;
+  }
+
+  .about-showcase-band h2 {
+    font-size: clamp(1.55rem, 6.2vw, 2rem);
+  }
+
+  .about-highlights-grid {
+    gap: 0.65rem;
+    margin: 1.35rem auto 1.65rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem 1.25rem;
+    margin-bottom: 1.75rem;
+  }
+
+  .footer-grid > :first-child {
+    grid-column: 1 / -1;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-neutral);
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding-top: 1.15rem;
+  }
+}
+
+@media (max-width: 540px) {
+  .capability-card {
+    padding: 1rem 0.85rem;
+    border-radius: 16px;
+  }
+
+  .about-showcase-actions .btn,
+  .cta-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
